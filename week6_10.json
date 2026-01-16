@@ -1,0 +1,987 @@
+[
+    {
+        "week": 6,
+        "title": "XX. Yüzyıla Girerken Osmanlı Devleti ve Trablusgarp Savaşı",
+        "summary": "<ul><li><strong>Osmanlı'nın Jeopolitik Önemi:</strong> Asya, Afrika ve Avrupa'da toprakları olması, kara ve deniz yolları üzerinde bulunması stratejik önemini artırmış ancak dış tehditlere açık hale getirmiştir.</li><li><strong>Büyük Devletlerin Emelleri:</strong><br>- <strong>Rusya:</strong> Sıcak denizlere inmek, Panslavizm, Boğazları ele geçirmek.<br>- <strong>İngiltere:</strong> Sömürge yollarını korumak, önceleri toprak bütünlüğünü savunurken sonra vazgeçip işgallere başlamıştır (Kıbrıs, Mısır).<br>- <strong>Fransa:</strong> Kuzey Afrika ve Suriye üzerinde emelleri vardı.<br>- <strong>Almanya:</strong> İngiltere ile rekabeti nedeniyle Osmanlı'ya yakınlaşmış, toprak bütünlüğünü koruyucu politika izlemiştir.</li><li><strong>Trablusgarp Savaşı (1911-1912):</strong><br>- <strong>Neden:</strong> İtalya'nın sömürge arayışı ve gelişen sanayisi için hammadde isteği.<br>- Osmanlı donanması yetersiz olduğu için denizden müdahale edemedi.<br>- <strong>Mustafa Kemal ve Enver Bey</strong> gibi gönüllü subaylar yerel halkı örgütleyerek Derne, Tobruk ve Bingazi'de başarılar kazandı.<br>- <strong>Uşi Antlaşması (1912):</strong> Savaş sonunda imzalandı. Trablusgarp ve Bingazi İtalya'ya verildi. 12 Ada geçici olarak İtalya'ya bırakıldı.<br>- <strong>Sonuç:</strong> Osmanlı Kuzey Afrika'daki son toprağını kaybetti.</li></ul>",
+        "questions": [
+            {
+                "question": "Mustafa Kemal'in sömürgeciliğe karşı ilk savaşı hangisidir?",
+                "options": [
+                    "Çanakkale Savaşı",
+                    "Balkan Savaşları",
+                    "Trablusgarp Savaşı",
+                    "Kurtuluş Savaşı"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Trablusgarp Savaşı sonunda imzalanan ve Osmanlı'nın Kuzey Afrika'daki varlığını sona erdiren antlaşma hangisidir?",
+                "options": [
+                    "Londra Antlaşması",
+                    "Uşi Antlaşması",
+                    "Bükreş Antlaşması",
+                    "İstanbul Antlaşması"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Rusya'nın Slav ırkından olanları kendi hakimiyeti altında toplama politikasına ne ad verilir?",
+                "options": [
+                    "Pangermenizm",
+                    "Pantürkizm",
+                    "Panslavizm",
+                    "Sömürgecilik"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Uşi Antlaşması ile 12 Ada geçici olarak hangi devlete bırakılmıştır?",
+                "options": [
+                    "Yunanistan",
+                    "İtalya",
+                    "İngiltere",
+                    "Fransa"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Trablusgarp Savaşı'nda Mustafa Kemal hangi şehirlerde başarı kazanmıştır?",
+                "options": [
+                    "Trablus ve Bingazi",
+                    "Derne ve Tobruk",
+                    "Selanik ve Manastır",
+                    "Bingazi ve Derne"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Mustafa Kemal, Trablusgarp Savaşı'na hangi takma adla ve hangi mesleği icra ediyor görünerek gitmiştir?",
+                "options": [
+                    "Gazeteci Şerif Bey",
+                    "Kuyumcu Hamdi",
+                    "Tüccar Mehmet",
+                    "Doktor Ali"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Enver Bey (Paşa), Trablusgarp Savaşı'na hangi takma adla katılmıştır?",
+                "options": [
+                    "Kuyumcu Hamdi",
+                    "Gazeteci Şerif",
+                    "HalI Tüccarı",
+                    "Öğretmen"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Devleti'nin Trablusgarp'a karadan asker gönderememesinin sebebi nedir?",
+                "options": [
+                    "Mısır'ın İngiliz işgalinde olması",
+                    "Yolun çok uzun olması",
+                    "Askerin yetersiz olması",
+                    "Çöl fırtınaları"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Devleti'nin Trablusgarp'a denizden donanma gönderememesinin temel sebebi nedir?",
+                "options": [
+                    "Donanmanın Haliç'te çürümeye terk edilmiş olması ve yetersizliği",
+                    "Yunan donanmasının engellemesi",
+                    "Yakıtın olmaması",
+                    "Kaptanların tecrübesizliği"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Dünya harp tarihinde ilk kez uçağın savaş aracı olarak kullanıldığı savaş hangisidir?",
+                "options": [
+                    "Trablusgarp Savaşı",
+                    "I. Dünya Savaşı",
+                    "Balkan Savaşı",
+                    "Kırım Savaşı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Uşi Antlaşması'nda 'Trablusgarp halkı dini bakımdan Osmanlı Halifesine bağlı kalacaktır' maddesinin amacı nedir?",
+                "options": [
+                    "Bölge ile dini ve kültürel bağları korumak",
+                    "Vergi toplamak",
+                    "İtalya'yı yönetmek",
+                    "Asker gönderebilmek"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal, Trablusgarp Savaşı sırasında hangi gözünden yaralanmıştır?",
+                "options": [
+                    "Sol gözü",
+                    "Sağ gözü",
+                    "Yaralanmamıştır",
+                    "İki gözü"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İtalya'nın Trablusgarp'ı işgal etmesinde hangi devletlerin gizli veya açık onayı etkili olmuştur?",
+                "options": [
+                    "İngiltere, Fransa ve Rusya",
+                    "Almanya ve Avusturya",
+                    "Çin ve Japonya",
+                    "Sadece Rusya"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal Trablusgarp Savaşı'ndan sonra hangi rütbeye terfi etmiştir?",
+                "options": [
+                    "Binbaşı",
+                    "Yarbay",
+                    "Albay",
+                    "General"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Devleti'nin Kuzey Afrika'daki son toprak parçasını kaybettiği savaş hangisidir?",
+                "options": [
+                    "Trablusgarp Savaşı",
+                    "Mısır Seferi",
+                    "Tunus Savaşı",
+                    "Cezayir Savaşı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İtalya, Osmanlı Devleti'ni barışa zorlamak için nereleri işgal veya abluka etmiştir?",
+                "options": [
+                    "On İki Ada ve Çanakkale Boğazı",
+                    "İstanbul",
+                    "Kıbrıs",
+                    "Girit"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal'in yerel halkı örgütleyerek İtalyanlara karşı gerilla savaşı taktiğini uyguladığı ilk savaş hangisidir?",
+                "options": [
+                    "Trablusgarp Savaşı",
+                    "Kurtuluş Savaşı",
+                    "Balkan Savaşı",
+                    "I. Dünya Savaşı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Uşi Antlaşması nerede imzalanmıştır?",
+                "options": [
+                    "İsviçre",
+                    "İtalya",
+                    "Fransa",
+                    "İngiltere"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İtalyanların Trablusgarp'ı işgal gerekçesi neydi?",
+                "options": [
+                    "Osmanlı'nın bölgeyi geri bıraktığı ve 'medeniyet' götüreceği iddiası",
+                    "Osmanlı'nın İtalya'ya saldırması",
+                    "Halkın İtalya'yı istemesi",
+                    "Petrol bulunması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Trablusgarp Savaşı devam ederken başlayan ve Osmanlı'yı barışa zorlayan diğer savaş hangisidir?",
+                "options": [
+                    "Balkan Savaşları",
+                    "I. Dünya Savaşı",
+                    "Kırım Savaşı",
+                    "93 Harbi"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 7,
+        "title": "Balkan Savaşları (1912-1913)",
+        "summary": "<ul><li><strong>I. Balkan Savaşı:</strong><br>- <strong>Neden:</strong> Rusya'nın kışkırtması, Panslavizm, Osmanlı'nın zayıf durumu.<br>- <strong>Katılanlar:</strong> Bulgaristan, Yunanistan, Sırbistan, Karadağ (Osmanlı'ya karşı).<br>- Osmanlı ordusundaki siyasi çekişmeler ve hazırlıksızlık yenilgiye neden oldu.<br>- <strong>Londra Antlaşması (1913):</strong> Savaş sonunda imzalandı. Osmanlı Midye-Enez hattının batısındaki toprakları (Edirne dahil) kaybetti.</li><li><strong>II. Balkan Savaşı:</strong><br>- <strong>Neden:</strong> I. Balkan Savaşı'nda Bulgaristan'ın fazla toprak alması.<br>- <strong>Katılanlar:</strong> Yunanistan, Sırbistan, Karadağ, Romanya (Bulgaristan'a karşı). Osmanlı da Edirne'yi geri almak için katıldı.<br>- <strong>Sonuç:</strong> Osmanlı Edirne ve Kırklareli'ni geri aldı.<br>- <strong>Antlaşmalar:</strong> Bükreş (Balkan devletleri arası), İstanbul (Osmanlı-Bulgaristan), Atina (Osmanlı-Yunanistan).</li><li><strong>Genel Sonuçlar:</strong> Balkanlardaki Türk hakimiyeti sona erdi. Batı Trakya Türkleri sorunu başladı. Arnavutluk bağımsız oldu.</li></ul>",
+        "questions": [
+            {
+                "question": "I. Balkan Savaşı'nın başlamasına neden olan ve Osmanlı'ya ilk savaş ilan eden devlet hangisidir?",
+                "options": [
+                    "Bulgaristan",
+                    "Yunanistan",
+                    "Sırbistan",
+                    "Karadağ"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Ordunun siyasete karışmasının zararlarının en açık görüldüğü ve büyük toprak kayıplarının yaşandığı savaş hangisidir?",
+                "options": [
+                    "Trablusgarp Savaşı",
+                    "I. Balkan Savaşı",
+                    "II. Balkan Savaşı",
+                    "I. Dünya Savaşı"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "II. Balkan Savaşı sonucunda Osmanlı Devleti hangi şehri geri almayı başarmıştır?",
+                "options": [
+                    "Selanik",
+                    "Manastır",
+                    "Edirne",
+                    "Üsküp"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "I. Balkan Savaşı sonucunda Osmanlı Devleti'nin batı sınırı hangi hat olmuştur?",
+                "options": [
+                    "Meriç Nehri",
+                    "Midye-Enez Hattı",
+                    "Sakarya Nehri",
+                    "Tuna Nehri"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Balkan Savaşları sırasında Osmanlı'dan ayrılarak bağımsızlığını ilan eden son Balkan devleti hangisidir?",
+                "options": [
+                    "Arnavutluk",
+                    "Bulgaristan",
+                    "Sırbistan",
+                    "Yunanistan"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "I. Balkan Savaşı'nda Osmanlı Devleti'ne karşı birleşen 'Balkan Birliği' devletleri hangileridir?",
+                "options": [
+                    "Bulgaristan, Yunanistan, Sırbistan, Karadağ",
+                    "Romanya, Arnavutluk, Sırbistan",
+                    "Makedonya, Hırvatistan, Bosna",
+                    "Yunanistan, İtalya, Bulgaristan"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "I. Balkan Savaşı'nın kaybedilmesinin en önemli iç sebebi nedir?",
+                "options": [
+                    "Ordunun içine siyasetin girmesi ve alaylı-mektepli çatışması",
+                    "Asker sayısının azlığı",
+                    "Silah eksikliği",
+                    "Dış güçlerin baskısı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "I. Balkan Savaşı sırasında gerçekleşen hükümet darbesine ne ad verilir?",
+                "options": [
+                    "Bab-ı Ali Baskını",
+                    "31 Mart Vakası",
+                    "Kuleli Vakası",
+                    "Çırağan Vakası"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Kendi başına Ege Denizi'nde Yunan donanmasına karşı mücadele eden ve 'Hamidiye Kahramanı' olarak bilinen komutan kimdir?",
+                "options": [
+                    "Rauf Orbay",
+                    "Enver Paşa",
+                    "Cemal Paşa",
+                    "Mustafa Kemal"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "I. Balkan Savaşı sonunda en çok toprak kazanan ve Ege Denizi'ne ulaşan devlet hangisidir?",
+                "options": [
+                    "Bulgaristan",
+                    "Sırbistan",
+                    "Yunanistan",
+                    "Karadağ"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Balkan Savaşı'na diğer Balkan devletlerinin yanında katılan devlet hangisidir (I. Balkan Savaşı'na katılmamıştı)?",
+                "options": [
+                    "Romanya",
+                    "Arnavutluk",
+                    "Macaristan",
+                    "Rusya"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Edirne'nin geri alınmasında (Edirne Fatihi) başrol oynayan İttihat ve Terakki lideri kimdir?",
+                "options": [
+                    "Enver Paşa",
+                    "Talat Paşa",
+                    "Cemal Paşa",
+                    "Resneli Niyazi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal, Balkan Savaşları sırasında nerede görev yapmıştır?",
+                "options": [
+                    "Bolayır Kolordusu'nda (Gelibolu)",
+                    "Selanik'te",
+                    "Manastır'da",
+                    "Sofya'da"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Devleti'nden ayrılarak bağımsızlığını ilan eden son Balkan devleti ve halkın çoğunluğu Müslüman olan devlet hangisidir?",
+                "options": [
+                    "Arnavutluk",
+                    "Bosna Hersek",
+                    "Kosova",
+                    "Makedonya"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Balkan Savaşları'ndan sonra Mustafa Kemal hangi göreve atanmıştır?",
+                "options": [
+                    "Sofya Ateşemiliterliği",
+                    "İstanbul Merkez Komutanlığı",
+                    "Hareket Ordusu Komutanlığı",
+                    "Muş Valiliği"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Girit Adası'nın Yunanistan'a ait olduğu hangi antlaşma ile kesinleşmiştir?",
+                "options": [
+                    "Atina Antlaşması (1913)",
+                    "İstanbul Antlaşması",
+                    "Londra Antlaşması",
+                    "Uşi Antlaşması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Balkan Savaşları'nın kaybedilmesi Anadolu'nun demografik yapısını nasıl etkilemiştir?",
+                "options": [
+                    "Balkanlardan Anadolu'ya büyük Türk göçleri yaşanmış ve Türk nüfusu artmıştır",
+                    "Nüfus azalmıştır",
+                    "Nüfus değişmemiştir",
+                    "Gayrimüslim nüfus artmıştır"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Balkan Savaşları yenilgisi orduda hangi reformun yapılmasına yol açmıştır?",
+                "options": [
+                    "Alman askeri heyetlerinin getirilerek ordunun modernize edilmesi",
+                    "Ordunun lağvedilmesi",
+                    "Donanmanın satılması",
+                    "Yeniçeri Ocağı'nın kurulması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Bab-ı Ali Baskını ile iktidarı tam olarak ele geçiren siyasi grup hangisidir?",
+                "options": [
+                    "İttihat ve Terakki Cemiyeti",
+                    "Hürriyet ve İtilaf Fırkası",
+                    "Ahrar Fırkası",
+                    "Halk Fırkası"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Günümüz Türkiye-Bulgaristan sınırının temelini oluşturan antlaşma hangisidir?",
+                "options": [
+                    "İstanbul Antlaşması (1913)",
+                    "Atina Antlaşması",
+                    "Bükreş Antlaşması",
+                    "Londra Antlaşması"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 8,
+        "title": "I. Dünya Savaşı ve Cepheler",
+        "summary": "<ul><li><strong>Savaşın Nedenleri:</strong> Sömürgecilik yarışı, Hammadde ve pazar ihtiyacı, Milliyetçilik akımı, Bloklaşmalar (İtilaf vs İttifak).</li><li><strong>Osmanlı'nın Savaşa Girişi:</strong><br>- Siyasi yalnızlıktan kurtulmak, kaybedilen toprakları geri almak istemesi.<br>- Alman gemilerinin (Goeben ve Breslau) Osmanlı'ya sığınması ve Rus limanlarını bombalaması.</li><li><strong>Cepheler:</strong><br>- <strong>Kafkas Cephesi:</strong> Ruslarla savaşıldı. Sarıkamış Harekatı başarısız oldu. Mustafa Kemal Muş ve Bitlis'i geri aldı.<br>- <strong>Kanal Cephesi:</strong> İngiltere'nin sömürge yollarını kesmek için açıldı, başarısız oldu.<br>- <strong>Çanakkale Cephesi:</strong> İtilaf devletlerinin Rusya'ya yardım götürmek ve İstanbul'u almak için açtığı cephe. Osmanlı'nın kazandığı tek cephedir. Savaşın süresini uzattı.<br>- <strong>Irak Cephesi:</strong> Kut'ül Amare zaferi kazanıldı ancak sonra İngilizler Bağdat'ı işgal etti.</li></ul>",
+        "questions": [
+            {
+                "question": "Mustafa Kemal'in 'Anafartalar Kahramanı' olarak tanındığı cephe hangisidir?",
+                "options": [
+                    "Kafkas Cephesi",
+                    "Suriye Cephesi",
+                    "Çanakkale Cephesi",
+                    "Irak Cephesi"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "I. Dünya Savaşı'nda Osmanlı Devleti'nin toprak kazandığı (Kars, Ardahan, Batum) ve Rusya'nın savaştan çekildiği cephe hangisidir?",
+                "options": [
+                    "Kafkas Cephesi",
+                    "Galiçya Cephesi",
+                    "Kanal Cephesi",
+                    "Yemen Cephesi"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Osmanlı Devleti'nin I. Dünya Savaşı'na girmesine neden olan olay nedir?",
+                "options": [
+                    "Sırp veliahtının öldürülmesi",
+                    "Rusya'nın savaş ilanı",
+                    "Gobem ve Breslau gemilerinin Rus limanlarını bombalaması",
+                    "Çanakkale Savaşı'nın başlaması"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Osmanlı Ordusunun Irak cephesinde İngilizleri yendiği zaferin adı nedir?",
+                "options": [
+                    "Kut'ül Amare",
+                    "Gelibolu",
+                    "Plevne",
+                    "Dumlupınar"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İngiltere'nin sömürge yollarını kesmek amacıyla açılan cephe hangisidir?",
+                "options": [
+                    "Kafkas Cephesi",
+                    "Kanal Cephesi",
+                    "Hicaz-Yemen Cephesi",
+                    "Çanakkale Cephesi"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "I. Dünya Savaşı'nı başlatan kıvılcım (suikast) hangi şehirde gerçekleşmiştir?",
+                "options": [
+                    "Saraybosna",
+                    "Viyana",
+                    "Berlin",
+                    "Paris"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Devleti savaşın başında hangi blokta yer almak istemiştir?",
+                "options": [
+                    "İtilaf Devletleri (Anlaşma)",
+                    "İttifak Devletleri",
+                    "Tarafsız",
+                    "Uzak Doğu Bloku"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "I. Dünya Savaşı'nda Osmanlı Orduları Başkomutan Vekili kimdir?",
+                "options": [
+                    "Enver Paşa",
+                    "Talat Paşa",
+                    "Cemal Paşa",
+                    "Mustafa Kemal Paşa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı'ya sığınan ve 'Yavuz' ile 'Midilli' adlarını alan Alman gemileri hangi denize açılarak Rus limanlarını bombalamıştır?",
+                "options": [
+                    "Karadeniz",
+                    "Akdeniz",
+                    "Ege Denizi",
+                    "Marmara Denizi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Çanakkale Deniz Zaferi'nin tarihi nedir?",
+                "options": [
+                    "18 Mart 1915",
+                    "25 Nisan 1915",
+                    "19 Mayıs 1919",
+                    "30 Ağustos 1922"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal'in 'Ben size taarruzu değil, ölmeyi emrediyorum' sözünü söylediği yer neresidir?",
+                "options": [
+                    "Conkbayırı",
+                    "Anafartalar",
+                    "Arıburnu",
+                    "Seddülbahir"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Ermeni Tehciri (Sevk ve İskan Kanunu) hangi yıl ve neden çıkarılmıştır?",
+                "options": [
+                    "1915 - Ermeni çetelerinin Ruslarla işbirliği yapıp katliam yapmaları üzerine",
+                    "1914 - Savaş başladığı için",
+                    "1918 - Savaş bittiği için",
+                    "1920 - TBMM kararıyla"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Devleti'nin kanal cephesini açma amacı neydi?",
+                "options": [
+                    "Mısır'ı geri almak ve İngiltere'nin sömürge yollarını kesmek",
+                    "Petrol bulmak",
+                    "Rusya'ya yardım etmek",
+                    "Hindistan'ı işgal etmek"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Medine Müdafaası ile tanınan ve 'Çöl Kaplanı' lakabıyla bilinen komutan kimdir?",
+                "options": [
+                    "Fahreddin Paşa",
+                    "Enver Paşa",
+                    "Cemal Paşa",
+                    "Halil Paşa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Çanakkale Savaşı'nın dünya tarihi açısından en önemli sonucu nedir?",
+                "options": [
+                    "Savaşın süresini uzatması ve Çarlık Rusyası'nın yıkılmasına zemin hazırlaması",
+                    "Osmanlı'nın savaşı kazanması",
+                    "ABD'nin savaşa girmesi",
+                    "İtalya'nın taraf değiştirmesi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal, Kafkas Cephesi'nde hangi şehirleri Ruslardan geri almıştır?",
+                "options": [
+                    "Muş ve Bitlis",
+                    "Kars ve Ardahan",
+                    "Erzurum ve Erzincan",
+                    "Van ve Hakkari"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Rusya'nın I. Dünya Savaşı'ndan çekilerek Osmanlı ile imzaladığı antlaşma hangisidir?",
+                "options": [
+                    "Brest-Litovsk",
+                    "Versay",
+                    "Triannon",
+                    "Nöyyi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal Paşa'nın I. Dünya Savaşı'nda görev aldığı son cephe hangisidir?",
+                "options": [
+                    "Suriye-Filistin Cephesi",
+                    "Kafkas Cephesi",
+                    "Çanakkale Cephesi",
+                    "Makedonya Cephesi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "I. Dünya Savaşı'nda Osmanlı Devleti'nin toprak kazandığı tek cephe hangisidir?",
+                "options": [
+                    "Kafkas Cephesi (Brest-Litovsk ile)",
+                    "Çanakkale Cephesi",
+                    "Irak Cephesi",
+                    "Yemen Cephesi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Müttefiklere yardım amacıyla sınırlarımız dışında savaştığımız cepheler (Galiçya, Romanya, Makedonya) ne olarak adlandırılır?",
+                "options": [
+                    "Yardım Cepheleri",
+                    "Taarruz Cepheleri",
+                    "Savunma Cepheleri",
+                    "Gizli Cepheler"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 9,
+        "title": "Gizli Antlaşmalar ve Mondros Mütarekesi",
+        "summary": "<ul><li><strong>Gizli Antlaşmalar:</strong> Savaş sürerken İtilaf devletleri Osmanlı topraklarını kendi aralarında paylaştılar (Sykes-Picot, St. Jean de Maurienne vb.).</li><li><strong>Wilson İlkeleri (1918):</strong> ABD Başkanı Wilson'un yayınladığı ilkeler. 'Yenenler yenilenlerden toprak ve tazminat almayacak' maddesi Osmanlı'yı umutlandırdı.</li><li><strong>Mondros Ateşkes Antlaşması (30 Ekim 1918):</strong><br>- Osmanlı adına Rauf Orbay imzaladı.<br>- <strong>Madde 7:</strong> İtilaf devletleri güvenliklerini tehdit eden herhangi bir yeri işgal edebilecek. (Anadolu'nun işgaline zemin hazırladı).<br>- <strong>Madde 24:</strong> Vilayat-ı Sitte'de (6 Doğu ili) karışıklık çıkarsa işgal edilecek. (Ermeni devleti kurma amaçlı).<br>- Osmanlı ordusu terhis edildi, haberleşme ve ulaşım İtilaf devletlerinin kontrolüne geçti.</li></ul>",
+        "questions": [
+            {
+                "question": "Anadolu'nun işgaline hukuki gerekçe oluşturan Mondros Mütarekesi maddesi hangisidir?",
+                "options": [
+                    "1. Madde",
+                    "7. Madde",
+                    "24. Madde",
+                    "Toros tünellerinin işgali maddesi"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Mondros Mütarekesi'nde 'Vilayat-ı Sitte' (Altı İl) olarak geçen bölgede amaçlanan nedir?",
+                "options": [
+                    "Petrol çıkarmak",
+                    "Kürt devleti kurmak",
+                    "Ermeni devleti kurmak",
+                    "Rusya'ya vermek"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "I. Dünya Savaşı sırasında İtilaf devletlerinin Osmanlı topraklarını paylaştıkları antlaşmalara ne ad verilir?",
+                "options": [
+                    "Barış Antlaşmaları",
+                    "Ateşkes Antlaşmaları",
+                    "Gizli Antlaşmalar",
+                    "Ticaret Antlaşmaları"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Wilson İlkeleri'nin hangi maddesi Osmanlı Devleti'ni mütareke imzalamaya cesaretlendirmiştir?",
+                "options": [
+                    "Boğazların açık olması",
+                    "Yenenlerin yenilenlerden toprak ve tazminat almaması",
+                    "Gizli antlaşmaların yapılmaması",
+                    "Polonya devletinin kurulması"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "İngiltere ve Fransa'nın Ortadoğu topraklarını paylaştığı gizli antlaşma hangisidir?",
+                "options": [
+                    "Sykes-Picot",
+                    "Londra",
+                    "İstanbul",
+                    "St. Jean de Maurienne"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Gizli Antlaşmaları dünya kamuoyuna açıklayan devlet hangisidir?",
+                "options": [
+                    "Sovyet Rusya",
+                    "ABD",
+                    "İngiltere",
+                    "Fransa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İngiltere'nin Araplara bağımsızlık vaat ederek Osmanlı'ya karşı ayaklanmalarını sağladığı gizli antlaşma/protokol hangisidir?",
+                "options": [
+                    "MacMahon",
+                    "Sykes-Picot",
+                    "Londra",
+                    "İstanbul"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Filistin'de bir Yahudi devletinin kurulmasını öngören İngiliz deklarasyonu hangisidir?",
+                "options": [
+                    "Balfour Deklarasyonu",
+                    "Wilson İlkeleri",
+                    "Monroe Doktrini",
+                    "Truman Doktrini"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Wilson İlkeleri'nin 'Her ulus kendi geleceğini kendisi belirler' (Self-determinasyon) maddesi Osmanlı'da kime umut olmuştur?",
+                "options": [
+                    "Hem Türklere hem de azınlıklara",
+                    "Sadece İngilizlere",
+                    "Sadece Ermenilere",
+                    "Sadece Rumlara"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mondros Mütarekesi imzalandığında Sadrazam kimdi?",
+                "options": [
+                    "Ahmet İzzet Paşa",
+                    "Damat Ferit Paşa",
+                    "Talat Paşa",
+                    "Ali Rıza Paşa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mondros Mütarekesi hangi gemide imzalanmıştır?",
+                "options": [
+                    "Agamemnon Zırhlısı",
+                    "Yavuz Zırhlısı",
+                    "Midilli Zırhlısı",
+                    "Queen Elizabeth"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Ordusunun terhis edilmesini öngören mütareke hangisidir?",
+                "options": [
+                    "Mondros",
+                    "Mudanya",
+                    "Sevr",
+                    "Lozan"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mondros'un 'İtilaf Devletleri güvenliklerini tehdit eden herhangi bir yeri işgal edebilir' diyen en tehlikeli maddesi kaçıncı maddedir?",
+                "options": [
+                    "7. Madde",
+                    "24. Madde",
+                    "1. Madde",
+                    "10. Madde"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mondros'a göre Toros Tünelleri ve demiryollarının denetimi kime verilecektir?",
+                "options": [
+                    "İtilaf Devletlerine",
+                    "Osmanlı'ya",
+                    "Rusya'ya",
+                    "ABD'ye"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal'in Mondros Ateşkes Antlaşması'na ilk tepkisi ne olmuştur?",
+                "options": [
+                    "Çok tehlikeli olduğunu belirterek ordu komutanlarını ve hükümeti uyarmıştır",
+                    "Kabul etmiştir",
+                    "İmzalamıştır",
+                    "Sessiz kalmıştır"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mondros'tan sonra İngilizlerin Musul'u işgal etme gerekçesi neydi?",
+                "options": [
+                    "7. Maddeye dayanarak güvenlik tehdidi iddiası",
+                    "Halkın isteği",
+                    "Ermenileri korumak",
+                    "Türk ordusunun saldırması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Gizli antlaşmalarda İtalya'ya vaat edilip Paris Barış Konferansı'nda Yunanistan'a verilen yer neresidir?",
+                "options": [
+                    "İzmir ve çevresi",
+                    "Antalya",
+                    "Konya",
+                    "Mersin"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mondros imzalandığında Mustafa Kemal Paşa hangi görevdeydi?",
+                "options": [
+                    "Yıldırım Orduları Grup Komutanı",
+                    "9. Ordu Müfettişi",
+                    "Anafartalar Komutanı",
+                    "Hareket Ordusu Komutanı"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 10,
+        "title": "Mondros Sonrası İşgaller ve Paris Barış Konferansı",
+        "summary": "<ul><li><strong>İlk İşgaller:</strong><br>- İngilizler: Musul (İlk işgal edilen yer), İskenderun, Urfa, Antep, Maraş (sonra Fransızlara devrettiler).<br>- Fransızlar: Adana, Mersin, Hatay (Dörtyol - İlk kurşun).<br>- İtalyanlar: Antalya, Muğla, Konya.<br>- Yunanlılar: İzmir ve çevresi.</li><li><strong>İstanbul'un Fiilen İşgali (13 Kasım 1918):</strong> İtilaf donanması İstanbul'a geldi. Mustafa Kemal 'Geldikleri gibi giderler' dedi.</li><li><strong>Paris Barış Konferansı (1919):</strong><br>- Barış antlaşmalarının şartlarını belirlemek için toplandı.<br>- <strong>İzmir'in İşgali Kararı:</strong> İngiltere, güçlü bir İtalya yerine zayıf bir Yunanistan'ı tercih ederek İzmir'i Yunanlılara verdirdi.<br>- Milletler Cemiyeti kuruldu.</li></ul>",
+        "questions": [
+            {
+                "question": "Mondros Mütarekesi'nden sonra işgal edilen ilk Osmanlı toprağı neresidir?",
+                "options": [
+                    "İstanbul",
+                    "İzmir",
+                    "Musul",
+                    "Adana"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Mustafa Kemal'in İstanbul'a gelen işgal donanması için söylediği ünlü söz nedir?",
+                "options": [
+                    "Ordular ilk hedefiniz Akdeniz'dir",
+                    "Ya istiklal ya ölüm",
+                    "Geldikleri gibi giderler",
+                    "Hattı müdafaa yoktur sathı müdafaa vardır"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Paris Barış Konferansı'nda İzmir ve çevresinin İtalya yerine Yunanistan'a verilmesinin temel sebebi nedir?",
+                "options": [
+                    "Yunanistan'ın daha güçlü olması",
+                    "İngiltere'nin Akdeniz'de güçlü bir İtalya istememesi",
+                    "Bölgede Rum nüfusunun az olması",
+                    "Wilson ilkelerine uyulması"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Milli Mücadele'de düşmana karşı ilk kurşun (silahlı direniş) nerede atılmıştır?",
+                "options": [
+                    "İzmir - Hasan Tahsin",
+                    "Hatay Dörtyol",
+                    "Maraş - Sütçü İmam",
+                    "Ayvalık - Ali Çetinkaya"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Barış antlaşmalarının esaslarını belirlemek amacıyla toplanan konferans hangisidir?",
+                "options": [
+                    "Londra Konferansı",
+                    "Paris Barış Konferansı",
+                    "San Remo Konferansı",
+                    "Berlin Konferansı"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Milli Mücadele'de işgallere karşı ilk direniş örgütü (istihbarat amaçlı) hangisidir?",
+                "options": [
+                    "Karakol Cemiyeti",
+                    "Mim Mim Grubu",
+                    "Felah Grubu",
+                    "Teşkilat-ı Mahsusa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Hatay Dörtyol'da Fransızlara karşı atılan ilk kurşun (19 Aralık 1918) kim tarafından atılmıştır?",
+                "options": [
+                    "Mehmet Çavuş (Kara Mehmet)",
+                    "Hasan Tahsin",
+                    "Sütçü İmam",
+                    "Şahin Bey"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Antep, Maraş ve Urfa'yı önce İngilizler işgal etmiş, sonra hangi devlete devretmişlerdir?",
+                "options": [
+                    "Fransa",
+                    "İtalya",
+                    "Yunanistan",
+                    "Rusya"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Paris Barış Konferansı'na ABD'nin katılma amacı nedir?",
+                "options": [
+                    "Wilson İlkeleri'nin uygulanmasını sağlamak ve Milletler Cemiyeti'ni kurmak",
+                    "Toprak kazanmak",
+                    "Almanya'yı yok etmek",
+                    "Osmanlı'yı savunmak"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İtalyanların Anadolu'daki işgal bölgelerinde izledikleri politika nasıldı?",
+                "options": [
+                    "Daha yumuşak, halkla iyi geçinmeye çalışan ve kültürel/arkeolojik faaliyetler yürüten",
+                    "Katliam yapan",
+                    "Sürgün yapan",
+                    "Şehirleri yakan"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İzmir'in Yunanlılar tarafından işgal edileceği kararı nerede alınmıştır?",
+                "options": [
+                    "Paris Barış Konferansı",
+                    "Mondros görüşmeleri",
+                    "Londra Konferansı",
+                    "Berlin Konferansı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İzmir'in işgali (15 Mayıs 1919) ile Mustafa Kemal'in Samsun'a çıkışı (19 Mayıs 1919) arasında kaç gün vardır?",
+                "options": [
+                    "4 gün",
+                    "10 gün",
+                    "1 ay",
+                    "1 yıl"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Rum çetelerinin Karadeniz'de karışıklık çıkarmasının temel amacı neydi?",
+                "options": [
+                    "Mondros'un 7. maddesini işleterek bölgenin işgal edilmesini ve Rum devleti kurulmasını sağlamak",
+                    "Ticaret yapmak",
+                    "Balıkçılık haklarını korumak",
+                    "Türkleri korumak"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Türklerin haklı olduğunu ve Rumların katliam yaptığını belirten ilk uluslararası rapor hangisidir?",
+                "options": [
+                    "Amiral Bristol Raporu",
+                    "General Harbord Raporu",
+                    "Milne Raporu",
+                    "Sandler Raporu"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Doğu Anadolu'da Ermeni iddialarını inceleyen ve Türklerin çoğunlukta olduğunu belirten Amerikan raporu hangisidir?",
+                "options": [
+                    "General Harbord Raporu",
+                    "Amiral Bristol Raporu",
+                    "King-Crane Raporu",
+                    "Cobden Raporu"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Yunan ilerleyişini durdurmak için İtilaf Devletleri tarafından çizilen yapay sınır çizgisine ne ad verilir?",
+                "options": [
+                    "Milne Hattı",
+                    "Yeşil Hat",
+                    "Brüksel Hattı",
+                    "Maginot Hattı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Milletler Cemiyeti (Cemiyet-i Akvam) hangi konferansta kurulmuştur?",
+                "options": [
+                    "Paris Barış Konferansı",
+                    "Viyana Kongresi",
+                    "Yalta Konferansı",
+                    "San Francisco Konferansı"
+                ],
+                "answer": 0
+            }
+        ]
+    }
+]

@@ -1,0 +1,1037 @@
+[
+    {
+        "week": 1,
+        "title": "Osmanlı Devleti’nin Klasik Dönemi ve Gerileme",
+        "summary": "<ul><li><strong>Osmanlı Devleti'nin Yapısı:</strong> XV. ve XVI. yüzyılda dünyanın en güçlü devletlerinden biri. Hoşgörü ve adalet temelli yönetim.</li><li><strong>Gerileme Nedenleri (İç):</strong><br>- <strong>Merkezi Yönetim:</strong> Ekberiyet ve Erşediyet sistemi (tecrübesiz padişahlar).<br>- <strong>Ordu:</strong> Yeniçeri Ocağı'nın bozulması.<br>- <strong>Ekonomi:</strong> Coğrafi keşifler ve kapitülasyonların olumsuz etkisi.</li><li><strong>Gerileme Nedenleri (Dış):</strong><br>- Doğal sınırlara ulaşılması.<br>- <strong>Coğrafi Keşifler:</strong> Ticaret yollarının değişmesi.<br>- <strong>Rönesans ve Reform:</strong> Avrupa'nın bilim ve teknikte ilerlemesi.<br>- <strong>Fransız İhtilali:</strong> Milliyetçilik akımının etkisi.</li><li><strong>Lale Devri (1718-1730):</strong><br>- Batı tarzında ilk yenileşme hareketleri.<br>- <strong>İlk Türk Matbaası:</strong> İbrahim Müteferrika tarafından kuruldu (1727).<br>- <strong>Geçici Elçilikler:</strong> Paris'e Yirmisekiz Mehmet Çelebi gönderildi.<br>- İtfaiye teşkilatı (Tulumbacılar) kuruldu.</li></ul>",
+        "questions": [
+            {
+                "question": "Osmanlı Devleti'nde gerileme döneminde tahta geçiş sisteminde yapılan ve en yaşlı hanedan üyesinin başa geçmesini öngören değişiklik nedir?",
+                "options": [
+                    "Veraset Sistemi",
+                    "Ekberiyet ve Erşediyet",
+                    "Devşirme Sistemi",
+                    "Sancağa Çıkma"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Osmanlı Devleti'nde Batı tarzında ilk ıslahatların yapıldığı dönem hangisidir?",
+                "options": [
+                    "Tanzimat Dönemi",
+                    "Meşrutiyet Dönemi",
+                    "Lale Devri",
+                    "Nizam-ı Cedid Dönemi"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Osmanlı'da ilk Türk matbaasını kim kurmuştur?",
+                "options": [
+                    "Yirmisekiz Mehmet Çelebi",
+                    "İbrahim Müteferrika",
+                    "Katip Çelebi",
+                    "Lagari Hasan Çelebi"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Lale Devri'nde kurulan itfaiye teşkilatına ne ad verilir?",
+                "options": [
+                    "Tulumbacılar",
+                    "Bostancılar",
+                    "Sekbanlar",
+                    "Nizam-ı Cedid"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Lale Devri hangi isyan ile sona ermiştir?",
+                "options": [
+                    "Kabakçı Mustafa İsyanı",
+                    "Patrona Halil İsyanı",
+                    "31 Mart Vakası",
+                    "Celali İsyanları"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "XV. ve XVI. yüzyıllarda dünyanın en güçlü devletlerinden biri kabul edilen devlet hangisidir?",
+                "options": [
+                    "Osmanlı Devleti",
+                    "Bizans İmparatorluğu",
+                    "Roma İmparatorluğu",
+                    "Selçuklu Devleti"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Duraklama ve gerileme döneminde bozulan, 'Ocak Devlet İçindir' anlayışı yerine 'Devlet Ocak İçindir' anlayışını benimseyen askeri teşkilat hangisidir?",
+                "options": [
+                    "Yeniçeri Ocağı",
+                    "Tımarlı Sipahiler",
+                    "Akıncılar",
+                    "Leventler"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Coğrafi Keşiflerin Osmanlı Devleti üzerindeki en büyük olumsuz etkisi nedir?",
+                "options": [
+                    "Ticaret yollarının değişmesi ve gümrük gelirlerinin azalması",
+                    "Nüfusun azalması",
+                    "Savaşların kaybedilmesi",
+                    "Toprak kaybı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Lale Devri hangi olay ile başlamıştır?",
+                "options": [
+                    "Pasarofça Antlaşması (1718)",
+                    "Karlofça Antlaşması",
+                    "İstanbul Antlaşması",
+                    "Zitvatorok Antlaşması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Lale Devri'nde Paris'e gönderilen ve 'Sefaretname' adlı eseriyle Avrupa'daki yenilikleri anlatan elçi kimdir?",
+                "options": [
+                    "Yirmisekiz Mehmet Çelebi",
+                    "Yusuf Agah Efendi",
+                    "Mustafa Reşit Paşa",
+                    "Ahmet Resmi Efendi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İbrahim Müteferrika tarafından kurulan matbaada basılan ilk eser nedir?",
+                "options": [
+                    "Vankulu Lügatı",
+                    "Kuran-ı Kerim",
+                    "Mevlid",
+                    "Seyahatname"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Lale Devri'nde dini eserlerin matbaada basılmasının yasaklanmasının temel sebebi nedir?",
+                "options": [
+                    "Hattatların işsiz kalmasını engellemek ve tutucuların tepkisi",
+                    "Kağıt yetersizliği",
+                    "Mürekkep bulunamaması",
+                    "Okuma oranının düşüklüğü"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Avrupa'daki milliyetçilik akımının Osmanlı'daki çok uluslu yapıyı bozmasına neden olan olay hangisidir?",
+                "options": [
+                    "Fransız İhtilali (1789)",
+                    "Sanayi Devrimi",
+                    "Coğrafi Keşifler",
+                    "Rönesans"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Gerileme döneminde yapılan ıslahatların genel karakteri nasıldır?",
+                "options": [
+                    "Yüzeysel ve kişilere bağlı kalmıştır, köklü değildir",
+                    "Halk tarafından desteklenmiştir",
+                    "Sadece hukuk alanındadır",
+                    "Ekonomik bağımsızlığı sağlamıştır"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Devleti'nin Avrupa'nın gerisinde kaldığını kabul ettiği ve Avrupa'yı örnek almaya başladığı ilk dönem hangisidir?",
+                "options": [
+                    "Lale Devri",
+                    "Kuruluş Dönemi",
+                    "Yükselme Dönemi",
+                    "Fetret Devri"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı'da ilk çiçek aşısı uygulaması hangi dönemde yapılmıştır?",
+                "options": [
+                    "Lale Devri",
+                    "Tanzimat Dönemi",
+                    "Meşrutiyet Dönemi",
+                    "Cumhuriyet Dönemi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı'nın doğal sınırlarına ulaşması neyin nedenlerinden biridir?",
+                "options": [
+                    "Duraklamanın",
+                    "Kuruluşun",
+                    "Yükselmenin",
+                    "Sanayileşmenin"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Kapitülasyonların sürekli hale getirilmesi (1740) Osmanlı ekonomisini nasıl etkilemiştir?",
+                "options": [
+                    "Olumsuz etkilemiş, yerli üretimi bitirmiştir",
+                    "Olumlu etkilemiş, ticareti artırmıştır",
+                    "Sanayiyi geliştirmiştir",
+                    "Hazineyi doldurmuştur"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Avrupa'da gerçekleşen ve Osmanlı'nın bilim/teknikte geri kalmasına yol açan düşünce hareketi hangisidir?",
+                "options": [
+                    "Rönesans ve Reform",
+                    "Skolastik Düşünce",
+                    "Feodalite",
+                    "Haçlı Seferleri"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Lale Devri'nin ünlü şairi kimdir?",
+                "options": [
+                    "Nedim",
+                    "Baki",
+                    "Fuzuli",
+                    "Nefi"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 2,
+        "title": "Değişim ve Dönüşüm (1789-1839)",
+        "summary": "<ul><li><strong>Fransız İhtilali (1789):</strong><br>- Osmanlı'yı <strong>Milliyetçilik</strong> akımı ile olumsuz etkiledi (azınlık isyanları).<br>- Demokratikleşme fikirlerini yaydı.</li><li><strong>III. Selim Dönemi (Nizam-ı Cedid):</strong><br>- <strong>Nizam-ı Cedid Ordusu:</strong> Batı tarzı ilk ordu.<br>- <strong>Daimi Elçilikler:</strong> İlk kez Londra'da açıldı (Yusuf Agah Efendi).<br>- <strong>İrad-ı Cedid:</strong> Yeni ordunun masrafları için kurulan hazine.<br>- Kabakçı Mustafa İsyanı ile sona erdi.</li><li><strong>II. Mahmut Dönemi:</strong><br>- <strong>Sened-i İttifak (1808):</strong> Padişah ve Ayanlar arasında. Padişahın yetkileri ilk kez sınırlandırıldı.<br>- <strong>Vaka-i Hayriye (1826):</strong> Yeniçeri Ocağı kaldırıldı. Yerine <strong>Asakir-i Mansure-i Muhammediye</strong> kuruldu.<br>- <strong>İlk Resmi Gazete:</strong> Takvim-i Vakayi.<br>- Tımar sistemi kaldırıldı, muhtarlıklar kuruldu.</li></ul>",
+        "questions": [
+            {
+                "question": "Osmanlı Devleti'nde ilk daimi elçilik hangi padişah döneminde açılmıştır?",
+                "options": [
+                    "III. Ahmet",
+                    "I. Mahmut",
+                    "III. Selim",
+                    "II. Mahmut"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Yeniçeri Ocağı'nın kaldırılması olayına tarihte ne ad verilir?",
+                "options": [
+                    "Vaka-i Vakvakiye",
+                    "Vaka-i Hayriye",
+                    "Edirne Vakası",
+                    "31 Mart Vakası"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Sened-i İttifak kimler arasında imzalanmıştır?",
+                "options": [
+                    "Padişah - Yeniçeriler",
+                    "Padişah - Halk",
+                    "Padişah - Ayanlar",
+                    "Padişah - Ulema"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "II. Mahmut döneminde çıkarılan ilk resmi gazete hangisidir?",
+                "options": [
+                    "Ceride-i Havadis",
+                    "Tercüman-ı Ahval",
+                    "Takvim-i Vakayi",
+                    "Tasvir-i Efkar"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Nizam-ı Cedid ordusunun masraflarını karşılamak için kurulan hazine hangisidir?",
+                "options": [
+                    "İrad-ı Cedid",
+                    "Hazine-i Hassa",
+                    "Maliye Nezareti",
+                    "Beytül Mal"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "III. Selim döneminde yapılan yeniliklerin tümüne ne ad verilir?",
+                "options": [
+                    "Nizam-ı Cedid",
+                    "Sekban-ı Cedid",
+                    "Eşkinci Ocağı",
+                    "Asakir-i Mansure"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İlk daimi (sürekli) elçilik nerede açılmıştır?",
+                "options": [
+                    "Londra",
+                    "Paris",
+                    "Viyana",
+                    "Berlin"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "III. Selim'in tahttan indirilip öldürülmesine neden olan isyan hangisidir?",
+                "options": [
+                    "Kabakçı Mustafa İsyanı",
+                    "Patrona Halil İsyanı",
+                    "Çınar Vakası",
+                    "Kuleli Vakası"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Mahmut döneminde Yeniçeri Ocağı'nın kaldırılmasıyla kurulan yeni ordunun adı nedir?",
+                "options": [
+                    "Asakir-i Mansure-i Muhammediye",
+                    "Nizam-ı Cedid",
+                    "Sekban-ı Cedid",
+                    "Hamidiye Alayları"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Sened-i İttifak'ın Türk tarihindeki demokratikleşme açısından önemi nedir?",
+                "options": [
+                    "Padişahın yetkileri ilk kez sınırlandırılmıştır",
+                    "Halk yönetime katılmıştır",
+                    "Anayasa kabul edilmiştir",
+                    "Cumhuriyet ilan edilmiştir"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Sened-i İttifak, Osmanlı Padişahı ile hangi güç arasında imzalanmıştır?",
+                "options": [
+                    "Ayanlar",
+                    "Yeniçeriler",
+                    "Ulema",
+                    "Loncalar"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Mahmut döneminde devlet memurlarının kılık kıyafetinde yapılan değişiklik (fes, pantolon) neyi amaçlamaktadır?",
+                "options": [
+                    "Modernleşmeyi ve dış görünüşte birliği sağlamak",
+                    "Dini kuralları uygulamak",
+                    "Ekonomiyi düzeltmek",
+                    "Orduyu güçlendirmek"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Köylerde ve mahallelerde 'Muhtarlık' teşkilatını kuran padişah kimdir?",
+                "options": [
+                    "II. Mahmut",
+                    "III. Selim",
+                    "I. Abdülhamid",
+                    "Abdülmecid"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Mahmut döneminde tercüme işlerini yürütmek için kurulan kurum hangisidir?",
+                "options": [
+                    "Tercüme Odası",
+                    "Dil Kurumu",
+                    "Encümen-i Daniş",
+                    "Maarif Nezareti"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Tımar sisteminin kaldırılmasıyla devlet memurlarına ne bağlanmıştır?",
+                "options": [
+                    "Maaş",
+                    "Toprak",
+                    "Ganimet",
+                    "Vergi toplama hakkı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Divan-ı Hümayun'un kaldırılarak yerine nazırlıkların (bakanlıkların) kurulması hangi padişah dönemindedir?",
+                "options": [
+                    "II. Mahmut",
+                    "III. Selim",
+                    "Fatih Sultan Mehmet",
+                    "Kanuni Sultan Süleyman"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İlk nüfus sayımı (askeri ve vergi amaçlı) hangi padişah döneminde yapılmıştır?",
+                "options": [
+                    "II. Mahmut",
+                    "III. Selim",
+                    "IV. Murat",
+                    "Abdülaziz"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Mahmut döneminde salgın hastalıklara karşı uygulanan tedbir nedir?",
+                "options": [
+                    "Karantina",
+                    "Aşı",
+                    "Sokağa çıkma yasağı",
+                    "Hastanelerin kapatılması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Yurt içi seyahatlerde 'Mürur Tezkeresi' (İç Pasaport) uygulaması hangi dönemde başlamıştır?",
+                "options": [
+                    "II. Mahmut",
+                    "Lale Devri",
+                    "Tanzimat Dönemi",
+                    "Meşrutiyet Dönemi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Mahmut'a yenilikleri nedeniyle halk arasında verilen lakap neydi?",
+                "options": [
+                    "Gavur Padişah",
+                    "Veli",
+                    "Kanuni",
+                    "Yavuz"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 3,
+        "title": "Tanzimat Dönemi (1839-1861)",
+        "summary": "<ul><li><strong>Tanzimat Fermanı (1839):</strong><br>- Gülhane Hatt-ı Hümayunu.<br>- Mustafa Reşit Paşa tarafından okundu.<br>- Hukuk üstünlüğü, can, mal ve namus güvenliği, adil vergi.<br>- Padişah kendi gücünün üstünde kanun gücünü tanıdı.</li><li><strong>Kırım Savaşı (1853-1856):</strong><br>- Osmanlı Devleti ilk kez <strong>dış borç</strong> aldı (İngiltere'den).<br>- Paris Antlaşması (1856) ile Osmanlı bir Avrupa devleti sayıldı.</li><li><strong>Islahat Fermanı (1856):</strong><br>- Gayrimüslimlere geniş haklar verildi (devlet memuru olma, il meclislerine üye olma).<br>- Avrupalı devletlerin iç işlerine karışmasını önlemek amacıyla ilan edildi.</li><li><strong>Abdülmecid Dönemi Gelişmeleri:</strong><br>- İlk kağıt para (Kaime), ilk banka, Dolmabahçe Sarayı.</li></ul>",
+        "questions": [
+            {
+                "question": "Tanzimat Fermanı'nın ilan edilmesinde etkili olan Osmanlı devlet adamı kimdir?",
+                "options": [
+                    "Mithat Paşa",
+                    "Mustafa Reşit Paşa",
+                    "Alemdar Mustafa Paşa",
+                    "Ahmet Cevdet Paşa"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Osmanlı Devleti ilk dış borcu hangi savaş sırasında almıştır?",
+                "options": [
+                    "93 Harbi",
+                    "Balkan Savaşları",
+                    "Kırım Savaşı",
+                    "Trablusgarp Savaşı"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Islahat Fermanı'nın temel amacı nedir?",
+                "options": [
+                    "Yeniçeri Ocağı'nı kaldırmak",
+                    "Gayrimüslimlere eşit haklar vermek",
+                    "Cumhuriyeti ilan etmek",
+                    "Kapitülasyonları kaldırmak"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Padişahın kendi gücünün üstünde kanun gücünü tanıdığı ilk belge hangisidir?",
+                "options": [
+                    "Sened-i İttifak",
+                    "Tanzimat Fermanı",
+                    "Islahat Fermanı",
+                    "Kanun-i Esasi"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Hangi antlaşma ile Osmanlı Devleti bir Avrupa devleti sayılmıştır?",
+                "options": [
+                    "Londra Antlaşması",
+                    "Paris Antlaşması",
+                    "Berlin Antlaşması",
+                    "Uşi Antlaşması"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Tanzimat Fermanı'nın diğer adı nedir?",
+                "options": [
+                    "Gülhane Hatt-ı Hümayunu",
+                    "Adalet Fermanı",
+                    "Kanun-i Esasi",
+                    "Vilayet Nizamnamesi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Tanzimat Fermanı'nı Gülhane Parkı'nda okuyan devlet adamı kimdir?",
+                "options": [
+                    "Mustafa Reşit Paşa",
+                    "Ali Paşa",
+                    "Fuat Paşa",
+                    "Ahmet Vefik Paşa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Tanzimat Fermanı ile devletin güvence altına aldığı temel haklar nelerdir?",
+                "options": [
+                    "Can, mal, namus ve ırz güvenliği",
+                    "Sadece mülkiyet hakkı",
+                    "Sadece seyahat hakkı",
+                    "Sadece oy kullanma hakkı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "1856 Paris Antlaşması ile Osmanlı Devleti'nin kazandığı statü nedir?",
+                "options": [
+                    "Avrupa devleti sayılması ve toprak bütünlüğünün Avrupa garantisinde olması",
+                    "Süper güç olması",
+                    "Sömürge olması",
+                    "Tarafsız ülke olması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Islahat Fermanı'nın ilan edilmesinde etkili olan dış gelişme nedir?",
+                "options": [
+                    "Kırım Savaşı ve Paris Konferansı",
+                    "Fransız İhtilali",
+                    "Viyana Kongresi",
+                    "Balkan Savaşları"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Islahat Fermanı ile gayrimüslimlere verilen en önemli haklardan biri nedir?",
+                "options": [
+                    "Devlet memuru olabilme ve Cizye vergisinin kaldırılması",
+                    "Padişah olma hakkı",
+                    "Ordu kurma hakkı",
+                    "Bağımsız devlet kurma hakkı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı tarihinde ilk kağıt para 'Kaime' hangi dönemde basılmıştır?",
+                "options": [
+                    "Abdülmecid Dönemi",
+                    "II. Mahmut Dönemi",
+                    "Fatih Dönemi",
+                    "Yavuz Dönemi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı'nın ilk bankası olan Bank-ı Dersaadet hangi dönemde kurulmuştur?",
+                "options": [
+                    "Tanzimat Dönemi",
+                    "Lale Devri",
+                    "Gerileme Dönemi",
+                    "Yükselme Dönemi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Batı mimari tarzında (Barok/Rokoko) yapılan Dolmabahçe Sarayı hangi padişah tarafından yaptırılmıştır?",
+                "options": [
+                    "Sultan Abdülmecid",
+                    "Sultan Abdülaziz",
+                    "II. Abdülhamid",
+                    "III. Selim"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Tanzimat ve Islahat fermanlarının ortak amacı nedir?",
+                "options": [
+                    "Devleti dağılmaktan kurtarmak ve azınlık isyanlarını önlemek",
+                    "Sınırları genişletmek",
+                    "Halifeliği güçlendirmek",
+                    "Ekonomiyi küçültmek"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı Devleti'nde ilk demiryolu hattı (İzmir-Aydın) hangi dönemde yapılmıştır?",
+                "options": [
+                    "Tanzimat Dönemi",
+                    "Lale Devri",
+                    "Kuruluş Dönemi",
+                    "Cumhuriyet Dönemi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Bilim ve sanat akademisi olarak kurulan 'Encümen-i Daniş' hangi döneme aittir?",
+                "options": [
+                    "Tanzimat Dönemi",
+                    "Gerileme Dönemi",
+                    "Lale Devri",
+                    "Duraklama Dönemi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Amerikan İç Savaşı nedeniyle dünyada pamuk kıtlığı yaşanması Osmanlı tarımını nasıl etkilemiştir?",
+                "options": [
+                    "Pamuk üretimi ve ihracatı artmıştır",
+                    "Etkilememiştir",
+                    "Tarım çökmüştür",
+                    "Buğday ekimi artmıştır"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Tanzimat döneminde hukuk alanındaki ikiliklerin (Şeri ve Nizamiye mahkemeleri) sebebi nedir?",
+                "options": [
+                    "Batı tarzı yeni mahkemelerin yanında eski mahkemelerin de devam etmesi",
+                    "Hukukun olmaması",
+                    "Yargıç eksikliği",
+                    "Yabancı baskısı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı'nın Kırım Savaşı'nda (1853-1856) ittifak yaptığı devletler hangileridir?",
+                "options": [
+                    "İngiltere ve Fransa",
+                    "Rusya ve Avusturya",
+                    "Almanya ve İtalya",
+                    "ABD ve Japonya"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 4,
+        "title": "Meşrutiyet'e Giden Süreç (1861-1876)",
+        "summary": "<ul><li><strong>Sultan Abdülaziz Dönemi:</strong><br>- Avrupa seyahatine çıkan ilk ve tek Osmanlı padişahı.<br>- Donanma güçlendirildi (Dünyanın 3. büyük filosu).<br>- Demiryolu yatırımları arttı.</li><li><strong>Mecelle:</strong><br>- Ahmet Cevdet Paşa başkanlığında hazırlanan Osmanlı Medeni Kanunu.<br>- İslami hukuk kurallarına dayanır.</li><li><strong>Genç Osmanlılar (Jön Türkler):</strong><br>- Namık Kemal, Ziya Paşa, Şinasi.<br>- <strong>Meşrutiyet</strong> (Anayasal yönetim) fikrini savundular.<br>- 'Vatan', 'Hürriyet' kavramlarını işlediler.</li><li><strong>Abdülaziz'in Tahttan İndirilmesi:</strong><br>- Ekonomik kriz ve siyasi muhalefet sonucu 1876'da tahttan indirildi.</li></ul>",
+        "questions": [
+            {
+                "question": "Avrupa seyahatine çıkan ilk Osmanlı padişahı kimdir?",
+                "options": [
+                    "Abdülmecid",
+                    "II. Mahmut",
+                    "Sultan Abdülaziz",
+                    "II. Abdülhamid"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "'Vatan Şairi' olarak bilinen Genç Osmanlılar üyesi kimdir?",
+                "options": [
+                    "Ziya Paşa",
+                    "Namık Kemal",
+                    "Şinasi",
+                    "Tevfik Fikret"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Abdülaziz döneminde hazırlanan Osmanlı medeni kanunu hangisidir?",
+                "options": [
+                    "Kanun-i Esasi",
+                    "Sened-i İttifak",
+                    "Mecelle",
+                    "Tanzimat"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Genç Osmanlılar (Jön Türkler) temel olarak hangi yönetim biçimini savunmuşlardır?",
+                "options": [
+                    "Mutlakiyet",
+                    "Meşrutiyet",
+                    "Cumhuriyet",
+                    "Oligarşi"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Sultan Abdülaziz döneminde dünyanın 3. büyük filosu haline gelen askeri kuvvet hangisidir?",
+                "options": [
+                    "Kara Ordusu",
+                    "Donanma",
+                    "Hava Kuvvetleri",
+                    "Jandarma"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Sultan Abdülaziz'in ölümü ile ilgili tartışma nedir?",
+                "options": [
+                    "İntihar mı ettiği yoksa öldürüldüğü mü konusu",
+                    "Doğal nedenlerle mi öldüğü",
+                    "Savaşta mı öldüğü",
+                    "Zehirlendiği mi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Sultan Abdülaziz tarafından yaptırılan ünlü saraylar hangileridir?",
+                "options": [
+                    "Beylerbeyi ve Çırağan Sarayları",
+                    "Topkapı ve Yıldız Sarayları",
+                    "İshak Paşa Sarayı",
+                    "Edirne Sarayı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Ahmet Cevdet Paşa başkanlığında hazırlanan 'Mecelle' ne tür bir kanundur?",
+                "options": [
+                    "Medeni Kanun",
+                    "Ceza Kanunu",
+                    "Ticaret Kanunu",
+                    "Anayasa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mecelle'nin temeli neye dayanmaktadır?",
+                "options": [
+                    "İslami hukuk kurallarına (Hanefi fıkhı)",
+                    "Fransız hukukuna",
+                    "İsviçre hukukuna",
+                    "İtalyan hukukuna"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "'Vatan Yahut Silistre' adlı tiyatro eseri kime aittir?",
+                "options": [
+                    "Namık Kemal",
+                    "Ziya Paşa",
+                    "Şinasi",
+                    "Recaizade Mahmut Ekrem"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı'da ilk özel gazete olan 'Tercüman-ı Ahval'i kim çıkarmıştır?",
+                "options": [
+                    "Şinasi ve Agah Efendi",
+                    "Namık Kemal",
+                    "Ziya Paşa",
+                    "Ali Suavi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Genç Osmanlılar (Jön Türkler) cemiyetinin savunduğu temel düşünce nedir?",
+                "options": [
+                    "Meşrutiyet'in ilanı ve anayasal yönetim",
+                    "Padişahın yetkilerinin artırılması",
+                    "Cumhuriyet",
+                    "Teokrasi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Ziya Paşa, Namık Kemal ve Ali Suavi gibi aydınlar hangi siyasi hareketin öncüleridir?",
+                "options": [
+                    "Genç Osmanlılar (Yeni Osmanlılar)",
+                    "İttihat ve Terakki",
+                    "Hürriyet ve İtilaf",
+                    "Müdafaa-i Hukuk"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Sultan Abdülaziz'in tahttan indirilmesinin (1876) temel sebebi nedir?",
+                "options": [
+                    "Siyasi muhalefet, ekonomik kriz ve meşrutiyet isteği",
+                    "Sağlık sorunları",
+                    "Kendi isteği",
+                    "Dış baskılar"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı tarihinde en kısa süre (93 gün) tahtta kalan padişah kimdir?",
+                "options": [
+                    "V. Murat",
+                    "V. Mehmet Reşat",
+                    "Abdülaziz",
+                    "II. Abdülhamid"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Darülfünun (İstanbul Üniversitesi'nin temeli) resmen hangi dönemde eğitime başlamıştır?",
+                "options": [
+                    "Abdülaziz Dönemi (1870'ler)",
+                    "Lale Devri",
+                    "Fatih Dönemi",
+                    "Cumhuriyet Dönemi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Dünyanın ilk metrolarından biri olan 'Karaköy-Beyoğlu Tüneli' hangi padişah döneminde açılmıştır?",
+                "options": [
+                    "Sultan Abdülaziz",
+                    "II. Abdülhamid",
+                    "Abdülmecid",
+                    "V. Murat"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Osmanlı donanmasının dünyanın sayılı donanmaları arasına girmesi hangi padişahın özel ilgisiyle olmuştur?",
+                "options": [
+                    "Sultan Abdülaziz",
+                    "I. Abdülhamid",
+                    "III. Selim",
+                    "IV. Murat"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Genç Osmanlıların etkilendiği Avrupa düşünce akımı hangisidir?",
+                "options": [
+                    "Liberalizm ve Milliyetçilik",
+                    "Komünizm",
+                    "Faşizm",
+                    "Anarşizm"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mecelle, Cumhuriyet döneminde ne zaman uygulamadan kaldırılmıştır?",
+                "options": [
+                    "1926'da Türk Medeni Kanunu'nun kabulüyle",
+                    "1923'te Cumhuriyetin ilanıyla",
+                    "1920'de TBMM'nin açılmasıyla",
+                    "1928'de Harf İnkılabıyla"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 5,
+        "title": "Meşrutiyet Dönemi (1876-1908)",
+        "summary": "<ul><li><strong>II. Abdülhamid Dönemi:</strong><br>- <strong>I. Meşrutiyet (1876):</strong> Genç Osmanlıların etkisiyle ilan edildi.<br>- <strong>Kanun-i Esasi:</strong> Türk tarihinin ilk anayasası.<br>- <strong>Meclis-i Mebusan:</strong> İlk parlamento açıldı.<br>- <strong>93 Harbi (1877-78):</strong> Osmanlı-Rus savaşı bahane edilerek meclis kapatıldı.</li><li><strong>İstibdat Dönemi:</strong><br>- Meclisin kapalı olduğu 30 yıllık dönem.<br>- <strong>İslamcılık (Ümmetçilik):</strong> Devletin bütünlüğünü sağlamak için uygulanan politika.<br>- Hicaz Demiryolu inşa edildi.</li><li><strong>II. Meşrutiyet (1908):</strong><br>- İttihat ve Terakki Cemiyeti'nin baskısı ile yeniden ilan edildi.<br>- 'Hürriyetin İlanı' olarak kutlandı.</li><li><strong>31 Mart Vakası (1909):</strong><br>- Meşrutiyete karşı çıkan gerici isyan.<br>- <strong>Hareket Ordusu</strong> (Mahmut Şevket Paşa komutasında) tarafından bastırıldı.<br>- II. Abdülhamid tahttan indirildi.</li></ul>",
+        "questions": [
+            {
+                "question": "Osmanlı Devleti'nin ilk anayasası aşağıdakilerden hangisidir?",
+                "options": [
+                    "Teşkilat-ı Esasiye",
+                    "Kanun-i Esasi",
+                    "Sened-i İttifak",
+                    "Gülhane Hatt-ı Hümayunu"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "II. Abdülhamid döneminde uygulanan temel devlet politikası nedir?",
+                "options": [
+                    "Batıcılık",
+                    "Türkçülük",
+                    "İslamcılık",
+                    "Adem-i Merkeziyetçilik"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "31 Mart Vakası'nı bastıran ordunun adı nedir?",
+                "options": [
+                    "Nizam-ı Cedid",
+                    "Asakir-i Mansure",
+                    "Kuvayi Milliye",
+                    "Hareket Ordusu"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "II. Meşrutiyet'in ilanında etkili olan cemiyet hangisidir?",
+                "options": [
+                    "İttihat ve Terakki",
+                    "Hürriyet ve İtilaf",
+                    "Ahrar Fırkası",
+                    "Müdafaa-i Hukuk"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Abdülhamid meclisi hangi savaşı bahane ederek kapatmıştır?",
+                "options": [
+                    "Kırım Savaşı",
+                    "93 Harbi",
+                    "Balkan Savaşları",
+                    "Trablusgarp Savaşı"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "I. Meşrutiyet'in ilanında etkili olan devlet adamı ve anayasa hazırlayıcısı kimdir?",
+                "options": [
+                    "Mithat Paşa",
+                    "Enver Paşa",
+                    "Talat Paşa",
+                    "Cemal Paşa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Kanun-i Esasi'nin Padişaha tanıdığı en tartışmalı yetki nedir?",
+                "options": [
+                    "Sürgün yetkisi (113. Madde) ve Meclisi feshetme yetkisi",
+                    "Vergi toplama yetkisi",
+                    "Savaş ilan etme yetkisi",
+                    "Elçi atama yetkisi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "93 Harbi'nde (1877-1878 Osmanlı-Rus Savaşı) Erzurum savunmasının simgesi haline gelen kadın kahraman kimdir?",
+                "options": [
+                    "Nene Hatun",
+                    "Kara Fatma",
+                    "Şerife Bacı",
+                    "Halide Edip"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "93 Harbi'nde Plevne savunmasıyla efsaneleşen komutan kimdir?",
+                "options": [
+                    "Gazi Osman Paşa",
+                    "Ahmet Muhtar Paşa",
+                    "Süleyman Hüsnü Paşa",
+                    "Ali Fuat Paşa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Ayastefanos Antlaşması'nın yerine imzalanan ve Osmanlı'nın Balkanlarda büyük toprak kaybettiği antlaşma hangisidir?",
+                "options": [
+                    "Berlin Antlaşması (1878)",
+                    "Paris Antlaşması",
+                    "Londra Antlaşması",
+                    "Bükreş Antlaşması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Kıbrıs'ın idaresinin geçici olarak İngiltere'ye bırakılması hangi olayla gerçekleşmiştir?",
+                "options": [
+                    "Berlin Konferansı sırasında Rusya'ya karşı İngiltere'nin desteğini almak için",
+                    "Kırım Savaşı'nda",
+                    "I. Dünya Savaşı'nda",
+                    "Balkan Savaşları'nda"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Abdülhamid döneminde devletin resmi politikası haline gelen 'İslamcılık' fikrinin amacı nedir?",
+                "options": [
+                    "Tüm Müslümanları Halife etrafında toplayarak devleti parçalanmaktan kurtarmak",
+                    "Arap ülkelerini sömürmek",
+                    "Batılılaşmak",
+                    "Türklüğü yaymak"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Hicaz Demiryolu projesinin temel amacı nedir?",
+                "options": [
+                    "Kutsal topraklara ulaşımı kolaylaştırmak ve bölgedeki askeri otoriteyi güçlendirmek",
+                    "Turizmi geliştirmek",
+                    "Petrol taşımak",
+                    "Avrupa ile ticaret yapmak"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Duyun-u Umumiye İdaresi (1881) neden kurulmuştur?",
+                "options": [
+                    "Osmanlı'nın dış borçlarını ödeyememesi üzerine alacaklı devletlerin borçları tahsil etmesi için",
+                    "Vergi toplamak için",
+                    "Banka kurmak için",
+                    "Demiryolu yapmak için"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Abdülhamid döneminde Doğu Anadolu'da Ermeni çetelerine karşı kurulan birliklerin adı nedir?",
+                "options": [
+                    "Hamidiye Alayları",
+                    "Yeniçeriler",
+                    "Nizam-ı Cedid",
+                    "Kuvay-ı Milliye"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İttihat ve Terakki Cemiyeti nerede ve kimler tarafından kurulmuştur?",
+                "options": [
+                    "Askeri Tıbbiye öğrencileri tarafından İstanbul'da",
+                    "Paris'te Jön Türkler tarafından",
+                    "Selanik'te subaylar tarafından",
+                    "Berlin'de öğrenciler tarafından"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Meşrutiyet'in ilanına (1908) zemin hazırlayan dış gelişme nedir?",
+                "options": [
+                    "Reval Görüşmeleri",
+                    "Fransız İhtilali",
+                    "Sanayi Devrimi",
+                    "Viyana Kongresi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Türk tarihinde rejime karşı çıkan ilk isyan hangisidir?",
+                "options": [
+                    "31 Mart Vakası",
+                    "Şeyh Said İsyanı",
+                    "Menemen Olayı",
+                    "Patrona Halil İsyanı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "31 Mart İsyanı sonucunda tahttan indirilen padişah kimdir?",
+                "options": [
+                    "II. Abdülhamid",
+                    "V. Mehmet Reşat",
+                    "Abdülaziz",
+                    "V. Murat"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "II. Meşrutiyet'in ilanı sırasında (1908) bağımsızlığını ilan eden Balkan devleti hangisidir?",
+                "options": [
+                    "Bulgaristan",
+                    "Yunanistan",
+                    "Sırbistan",
+                    "Romanya"
+                ],
+                "answer": 0
+            }
+        ]
+    }
+]

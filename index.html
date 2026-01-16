@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atatürk İlkeleri ve İnkılap Tarihi - Final Hazırlık</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Tarih Çalış</h2>
+                <button id="close-sidebar" class="mobile-only"><i class="fas fa-times"></i></button>
+            </div>
+
+            <nav class="week-nav">
+                <button class="nav-btn active" data-target="dashboard">
+                    <i class="fas fa-home"></i> Ana Sayfa
+                </button>
+                <div class="week-list" id="week-list">
+                    <!-- Weeks will be injected here via JS -->
+                </div>
+                <button class="nav-btn special-btn" id="general-exam-btn">
+                    <i class="fas fa-graduation-cap"></i> GENEL SINAV
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <button id="toggle-sidebar" class="mobile-only"><i class="fas fa-bars"></i></button>
+                <h1 id="page-title">Final Hazırlık Portalı</h1>
+                <button id="theme-toggle" class="theme-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </header>
+
+            <div id="content-area" class="content-area">
+                <!-- Dynamic Content Goes Here -->
+                <div id="dashboard-view" class="view-section active">
+                    <div class="welcome-card">
+                        <h2>👋 Hoş Geldiniz!</h2>
+                        <p>Atatürk İlkeleri ve İnkılap Tarihi dersi final sınavına hazırlık için geliştirilmiş modern
+                            çalışma platformuna hoş geldiniz.</p>
+                        <p>Sol menüden çalışmak istediğiniz haftayı seçin veya kendinizi denemek için <strong>Genel
+                                Sınav</strong> modunu kullanın.</p>
+                    </div>
+                </div>
+
+                <div id="week-view" class="view-section hidden">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="summary">📝 Özet</button>
+                        <button class="tab-btn" data-tab="quiz">❓ Test Çöz</button>
+                    </div>
+
+                    <div id="summary-content" class="tab-content active">
+                        <!-- Summary injected here -->
+                    </div>
+
+                    <div id="quiz-content" class="tab-content">
+                        <!-- Quiz injected here -->
+                    </div>
+                </div>
+
+                <div id="exam-view" class="view-section hidden">
+                    <div class="exam-intro" id="exam-intro">
+                        <h2>Genel Deneme Sınavı</h2>
+                        <p>Tüm haftaların konularını kapsayan genel tekrar sınavı. (Tüm Soru Havuzu)</p>
+                        <p>Süre: Sınırsız (Kendinizi deneyin)</p>
+                        <button class="start-btn" onclick="startGeneralExam()">Sınavı Başlat</button>
+                    </div>
+                    <div class="exam-questions hidden" id="exam-questions">
+                        <!-- Exam questions injected here -->
+                    </div>
+                    <div class="exam-result hidden" id="exam-result">
+                        <!-- Exam results -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

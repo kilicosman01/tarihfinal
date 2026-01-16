@@ -1,0 +1,830 @@
+[
+    {
+        "week": 11,
+        "title": "İşgallere Karşı Düzenlenen Mitingler ve İzmir'in İşgali",
+        "summary": "<ul><li><strong>Mustafa Kemal'in İstanbul Faaliyetleri:</strong> 13 Kasım 1918'de İstanbul'a geldi. 'Geldikleri gibi giderler' dedi. Şişli'deki evinde Ali Fuat Paşa ve diğer arkadaşlarıyla toplantılar yaparak Anadolu'ya geçme planları yaptı.</li><li><strong>İzmir'in İşgali (15 Mayıs 1919):</strong><br>- Yunanlılar Paris Barış Konferansı kararıyla İzmir'e çıktı.<br>- Gazeteci Hasan Tahsin (Osmanlı Nevres) ilk kurşunu atarak direnişi başlattı ve şehit oldu.<br>- İşgal tüm yurtta büyük tepkiyle karşılandı.</li><li><strong>Protesto Mitingleri:</strong><br>- <strong>İstanbul Mitingleri:</strong> Fatih, Üsküdar (Doğancılar), Sultanahmet ve Kadıköy mitingleri. Halide Edip, Mehmet Emin Yurdakul, Hamdullah Suphi gibi isimler konuşma yaptı.<br>- <strong>Kastamonu Mitingi (10 Aralık 1919):</strong> İlk kadın mitingi. 3000'den fazla kadın katıldı.</li><li><strong>Mitinglerin Önemi:</strong> Milli bilincin uyanmasını, halkın işgallere karşı kenetlenmesini ve Kuva-yı Milliye ruhunun doğmasını sağladı.</li></ul>",
+        "questions": [
+            {
+                "question": "İzmir'in işgali sırasında Yunanlılara ilk kurşunu atarak direnişi başlatan kahraman gazeteci kimdir?",
+                "options": [
+                    "Hasan Tahsin",
+                    "Ali Çetinkaya",
+                    "Yörük Ali Efe",
+                    "Şahin Bey"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Milli Mücadele döneminde ilk kadın mitingi nerede düzenlenmiştir?",
+                "options": [
+                    "İstanbul",
+                    "İzmir",
+                    "Kastamonu",
+                    "Erzurum"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Mustafa Kemal Paşa'nın 'Geldikleri gibi giderler' sözünü nerede ve ne zaman söylemiştir?",
+                "options": [
+                    "Samsun'a çıktığında",
+                    "İzmir'in işgalini duyduğunda",
+                    "13 Kasım 1918'de İstanbul'a gelip işgal donanmasını gördüğünde",
+                    "Çanakkale Savaşı sırasında"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "İşgallere karşı düzenlenen Sultanahmet mitinginde konuşma yapan ünlü kadın yazarımız kimdir?",
+                "options": [
+                    "Halide Edip Adıvar",
+                    "Nene Hatun",
+                    "Fatma Aliye",
+                    "Afet İnan"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mitinglerin Milli Mücadele'deki en önemli katkısı nedir?",
+                "options": [
+                    "Düşmanı yurttan atması",
+                    "Milli bilinci uyandırması ve halkı kenetlemesi",
+                    "Düzenli orduyu kurması",
+                    "Silah ihtiyacını karşılaması"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Mustafa Kemal Paşa İstanbul'a geldiğinde işgal donanmasını görünce ne demiştir?",
+                "options": [
+                    "Geldikleri gibi giderler",
+                    "Ordular ilk hedefiniz Akdenizdir",
+                    "Ya istiklal ya ölüm",
+                    "Hattı müdafaa yoktur sathı müdafaa vardır"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal, İstanbul'da bulunduğu süreçte yakın arkadaşlarıyla gizli toplantıları nerede yapmıştır?",
+                "options": [
+                    "Pera Palas Oteli'nde",
+                    "Şişli'deki evinde",
+                    "Harbiye Nezareti'nde",
+                    "Dolmabahçe Sarayı'nda"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "İzmir'in işgaline karar verilen uluslararası konferans hangisidir?",
+                "options": [
+                    "Paris Barış Konferansı",
+                    "Londra Konferansı",
+                    "San Remo Konferansı",
+                    "Yalta Konferansı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Milli Mücadele'nin haklılığını dünyaya duyuran ilk uluslararası belge hangisidir (İzmir'in işgali sonrası)?",
+                "options": [
+                    "Amiral Bristol Raporu",
+                    "General Harbord Raporu",
+                    "Milne Hattı Raporu",
+                    "Sandler Raporu"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İzmir'de Yunanlılara karşı ilk kurşunu sıkan Hasan Tahsin'in mesleği nedir?",
+                "options": [
+                    "Gazeteci",
+                    "Asker",
+                    "Öğretmen",
+                    "Doktor"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Kastamonu'da düzenlenen ilk kadın mitinginin tarihi nedir?",
+                "options": [
+                    "10 Aralık 1919",
+                    "15 Mayıs 1919",
+                    "19 Mayıs 1919",
+                    "23 Nisan 1920"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Halide Edip Adıvar'ın, 'Milletimizin Mezar Taşları' ifadesini kullandığı ünlü miting hangisidir?",
+                "options": [
+                    "Sultanahmet Mitingi",
+                    "Fatih Mitingi",
+                    "Üsküdar Mitingi",
+                    "Kadıköy Mitingi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Milli bilincin uyanmasında ve Kuva-yı Milliye ruhunun oluşmasında en etkili toplumsal eylem nedir?",
+                "options": [
+                    "Protesto Mitingleri",
+                    "Telgraf Çekme",
+                    "Gazete Çıkarma",
+                    "Kongre Düzenleme"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İzmir'in işgali hangi ateşkesten sonra gerçekleşmiştir?",
+                "options": [
+                    "Mondros Ateşkes Antlaşması",
+                    "Mudanya Ateşkes Antlaşması",
+                    "Sevr Antlaşması",
+                    "Lozan Antlaşması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Yunanlıların İzmir'i işgal ederken dayandıkları sahte gerekçe neydi?",
+                "options": [
+                    "Bölgede Rumların çoğunlukta olduğu ve Türklerin Rumları katlettiği",
+                    "Tarihsel hakları olduğu",
+                    "Osmanlı'nın borçlarını ödemediği",
+                    "Stratejik güvenlik"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Milli Mücadele'ye destek veren 'Albayrak' gazetesi hangi ilimizde yayınlanmıştır?",
+                "options": [
+                    "Erzurum",
+                    "Sivas",
+                    "Ankara",
+                    "İzmir"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Aşağıdakilerden hangisi İzmir'in işgaline tepki olarak kurulan cemiyetlerden biridir?",
+                "options": [
+                    "Redd-i İlhak Cemiyeti",
+                    "Kilikyalılar Cemiyeti",
+                    "Milli Kongre Cemiyeti",
+                    "Trakya Paşaeli Cemiyeti"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İstanbul'un işgaline karşı en sert tepkilerden birini veren ve İngilizlerin tutukladığı milliyetçi şairimiz kimdir?",
+                "options": [
+                    "Mehmet Emin Yurdakul",
+                    "Ziya Gökalp",
+                    "Mehmet Akif Ersoy",
+                    "Namık Kemal"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "İzmir'in işgali sırasında 'Zito Venizelos' (Yaşasın Venizelos) demediği için şehit edilen Osmanlı subayı kimdir?",
+                "options": [
+                    "Albay Süleyman Fethi Bey",
+                    "Hasan Tahsin",
+                    "Ali Çetinkaya",
+                    "Kel Ali"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal Paşa 19 Mayıs 1919'da Samsun'a çıktığında rütbesi neydi?",
+                "options": [
+                    "Tuğgeneral (Mirliva)",
+                    "Albay",
+                    "Yarbay",
+                    "Mareşal"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 12,
+        "title": "Milli Mücadele'de Kurulan Cemiyetler",
+        "summary": "<ul><li><strong>Yararlı (Milli) Cemiyetler:</strong><br>- <strong>Trakya-Paşaeli:</strong> Yunan işgaline karşı Edirne'de kuruldu.<br>- <strong>İzmir Müdafaa-i Hukuk / Redd-i İlhak:</strong> İzmir'in işgaline karşı kuruldu.<br>- <strong>Vilayat-ı Şarkiye (Doğu Anadolu) M.H.C.:</strong> Doğu'da Ermeni devletine karşı kuruldu. Erzurum Kongresi'ni topladı.<br>- <strong>Trabzon Muhafaza-i Hukuk:</strong> Pontus Rum devletine karşı kuruldu.<br>- <strong>Kilikyalılar:</strong> Adana ve çevresini Fransız/Ermeni işgalinden kurtarmak için kuruldu.<br>- <strong>Milli Kongre:</strong> Basın-yayın yoluyla mücadeleyi savundu.<br>- <strong>Ortak Özellikleri:</strong> Bölgesel kurtuluş amaçlıdırlar. Sivas Kongresi'nde 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' adı altında birleştiler.</li><li><strong>Zararlı Cemiyetler:</strong><br>- <strong>Azınlıkların Kurduğu:</strong> Mavri Mira (Rum), Pontus Rum (Rum), Etnik-i Eterya (Rum), Taşnak ve Hınçak (Ermeni), Alyans İsrailit ve Makabi (Yahudi). Amaçları bağımsız devlet kurmaktı.<br>- <strong>Milli Varlığa Düşman (Türklerin Kurduğu):</strong> İngiliz Muhipleri (İngiliz mandasını savunanlar), Wilson Prensipleri (ABD mandasını savunanlar), Teali İslam (Hilafet yanlısı), Kürt Teali, Sulh ve Selamet-i Osmaniye.</li></ul>",
+        "questions": [
+            {
+                "question": "Bütün yararlı cemiyetler hangi kongrede 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' adı altında birleştirilmiştir?",
+                "options": [
+                    "Erzurum Kongresi",
+                    "Sivas Kongresi",
+                    "Alaşehir Kongresi",
+                    "Balıkesir Kongresi"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Aşağıdakilerden hangisi milli varlığa düşman, Türkler tarafından kurulan cemiyetlerden biri değildir?",
+                "options": [
+                    "İngiliz Muhipleri Cemiyeti",
+                    "Wilson Prensipleri Cemiyeti",
+                    "Kilikyalılar Cemiyeti",
+                    "Teali İslam Cemiyeti"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Doğu Anadolu'da bir Ermeni devleti kurulmasını engellemek amacıyla kurulan yararlı cemiyet hangisidir?",
+                "options": [
+                    "Trakya Paşaeli Cemiyeti",
+                    "Kilikyalılar Cemiyeti",
+                    "Vilayat-ı Şarkiye Müdafaa-i Hukuk Cemiyeti",
+                    "Redd-i İlhak Cemiyeti"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Adana ve çevresinin işgalini önlemek için kurulan cemiyet hangisidir?",
+                "options": [
+                    "Milli Kongre Cemiyeti",
+                    "Kilikyalılar Cemiyeti",
+                    "Trabzon Muhafaza-i Hukuk Cemiyeti",
+                    "Trakya Paşaeli Cemiyeti"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Mücadelesini silahlı direnişten çok basın-yayın yoluyla sürdüren yararlı cemiyet hangisidir?",
+                "options": [
+                    "Redd-i İlhak",
+                    "Milli Kongre Cemiyeti",
+                    "Kilikyalılar",
+                    "Trakya Paşaeli"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Milli (Yararlı) Cemiyetlerin ortak amacı nedir?",
+                "options": [
+                    "Yurdun bağımsızlığını ve bütünlüğünü sağlamak",
+                    "Padişahı korumak",
+                    "Yeni bir devlet kurmak",
+                    "Manda ve himayeyi savunmak"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Erzurum Kongresi'nin toplanmasında etkili olan cemiyetler hangileridir?",
+                "options": [
+                    "Vilayat-ı Şarkiye ve Trabzon Muhafaza-i Hukuk",
+                    "Kilikyalılar ve Trakya Paşaeli",
+                    "Milli Kongre ve Redd-i İlhak",
+                    "İzmir Müdafaa-i Hukuk ve Trakya Paşaeli"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Megali İdea (Büyük Yunanistan) hayalini gerçekleştirmek için çalışan zararlı cemiyet hangisidir?",
+                "options": [
+                    "Mavri Mira",
+                    "Hınçak",
+                    "Taşnak",
+                    "Alyans İsrailit"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Doğu Karadeniz'de bir Rum devleti kurmayı amaçlayan zararlı cemiyet hangisidir?",
+                "options": [
+                    "Pontus Rum Cemiyeti",
+                    "Etnik-i Eterya",
+                    "Kardos",
+                    "Mavri Mira"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Basın ve yayın yoluyla Türklerin haklı davasını dünyaya duyurmayı amaçlayan milli cemiyet hangisidir?",
+                "options": [
+                    "Milli Kongre Cemiyeti",
+                    "Kilikyalılar Cemiyeti",
+                    "Trakya Paşaeli Cemiyeti",
+                    "Redd-i İlhak Cemiyeti"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Ermeni terör örgütleri Taşnak ve Hınçak'ın amacı neydi?",
+                "options": [
+                    "Doğu Anadolu'da bağımsız bir Ermenistan kurmak",
+                    "Kilikya'da Fransız mandası oluşturmak",
+                    "Karadeniz'de ticaret yapmak",
+                    "Osmanlı Devleti'ni güçlendirmek"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İngiliz Muhipleri Cemiyeti'nin savunduğu düşünce nedir?",
+                "options": [
+                    "İngiliz mandası altına girmek",
+                    "Tam bağımsızlık",
+                    "Amerikan mandası",
+                    "Bölgesel kurtuluş"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Amerika Birleşik Devletleri'nin mandasını savunan cemiyet hangisidir?",
+                "options": [
+                    "Wilson Prensipleri Cemiyeti",
+                    "İngiliz Muhipleri Cemiyeti",
+                    "Teali İslam Cemiyeti",
+                    "Sulh ve Selamet-i Osmaniye"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Trakya-Paşaeli Cemiyeti'nin kuruluş amacı nedir?",
+                "options": [
+                    "Trakya'nın Yunan işgaline uğramasını önlemek",
+                    "İstanbul'u korumak",
+                    "Ege bölgesini savunmak",
+                    "Doğu Anadolu'yu savunmak"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Kilikyalılar Cemiyeti hangi bölgenin kurtuluşu için mücadele etmiştir?",
+                "options": [
+                    "Adana ve Çukurova",
+                    "Antalya ve çevresi",
+                    "İzmir ve çevresi",
+                    "Trabzon ve çevresi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Milli cemiyetler nerede ve ne zaman tek bir çatı altında birleştirilmiştir?",
+                "options": [
+                    "Sivas Kongresi'nde",
+                    "Erzurum Kongresi'nde",
+                    "Amasya Genelgesi'nde",
+                    "Havza Genelgesi'nde"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Milli cemiyetlerin birleştirilmesinden sonra aldıkları ortak isim nedir?",
+                "options": [
+                    "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti",
+                    "Vatan ve Hürriyet Cemiyeti",
+                    "İttihat ve Terakki",
+                    "Milli Kongre"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Teali İslam Cemiyeti'nin Milli Mücadele'ye bakışı nasıldı?",
+                "options": [
+                    "Milli Mücadele'ye karşı çıkmış, saltanat ve hilafeti savunmuştur",
+                    "Milli Mücadele'yi desteklemiştir",
+                    "Tarafsız kalmıştır",
+                    "Sadece dini hizmet vermiştir"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Hangisi azınlıkların kurduğu zararlı cemiyetlerden biri değildir?",
+                "options": [
+                    "Kürt Teali Cemiyeti",
+                    "Mavri Mira",
+                    "Taşnak",
+                    "Pontus Rum"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Sulh ve Selamet-i Osmaniye Fırkası'nın kurtuluş reçetesi neydi?",
+                "options": [
+                    "Padişah ve Halifenin emirlerine sıkı sıkıya bağlı kalmak",
+                    "Silahlı direniş",
+                    "Amerikan mandası",
+                    "Cumhuriyet ilanı"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 13,
+        "title": "Milli Mücadele'ye Hazırlık: Kongreler Dönemi",
+        "summary": "<ul><li><strong>Samsun'a Çıkış (19 Mayıs 1919):</strong> 9. Ordu Müfettişi olarak gitti. Milli Mücadele'nin fiilen başladığı tarih kabul edilir.</li><li><strong>Havza Genelgesi (28 Mayıs 1919):</strong> İşgallerin mitinglerle protesto edilmesini ve orduların terhis edilmemesini istedi. Milli bilinç uyanmaya başladı.</li><li><strong>Amasya Genelgesi (22 Haziran 1919):</strong><br>- 'Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.' (Gerekçe)<br>- 'Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.' (Amaç ve Yöntem - İlk kez egemenlikten bahsedildi)<br>- Sivas'ta ulusal bir kongre toplanması kararlaştırıldı.<br>- Milli Mücadele'nin programı niteliğindedir.</li><li><strong>Erzurum Kongresi (23 Temmuz - 7 Ağustos 1919):</strong><br>- Toplanış şekli bölgesel, aldığı kararlar ulusaldır.<br>- 'Milli sınırlar içinde vatan bir bütündür, bölünemez.' (İlk kez sınırlardan bahsedildi)<br>- Manda ve himaye ilk kez reddedildi.<br>- Temsil Heyeti oluşturuldu (Başkan: M. Kemal).</li><li><strong>Sivas Kongresi (4-11 Eylül 1919):</strong><br>- Her yönüyle ulusal bir kongredir.<br>- Manda ve himaye kesin olarak reddedildi.<br>- Tüm yararlı cemiyetler birleştirildi (A-RMHC).<br>- Temsil Heyeti tüm yurdu temsil eder hale geldi. Ali Fuat Paşa Batı Cephesi komutanlığına atandı (İlk yürütme yetkisi).</li></ul>",
+        "questions": [
+            {
+                "question": "Milli Mücadele'nin gerekçesi, amacı ve yönteminin belirlendiği belge hangisidir?",
+                "options": [
+                    "Havza Genelgesi",
+                    "Amasya Genelgesi",
+                    "Erzurum Kongresi Kararları",
+                    "Misak-ı Milli"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "'Manda ve himaye' fikrinin ilk kez reddedildiği yer neresidir?",
+                "options": [
+                    "Amasya Genelgesi",
+                    "Erzurum Kongresi",
+                    "Sivas Kongresi",
+                    "Amasya Görüşmeleri"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Temsil Heyeti'nin Ali Fuat Paşa'yı Batı Cephesi Komutanlığı'na ataması, heyetin hangi yetkiyi kullandığını gösterir?",
+                "options": [
+                    "Yasama",
+                    "Yargı",
+                    "Yürütme",
+                    "Denetleme"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Milli Mücadele'de milli sınırlardan ilk kez nerede bahsedilmiştir?",
+                "options": [
+                    "Havza Genelgesi",
+                    "Amasya Genelgesi",
+                    "Erzurum Kongresi",
+                    "Sivas Kongresi"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Mustafa Kemal'in Samsun'a çıkarken resmi görevi neydi?",
+                "options": [
+                    "3. Ordu Komutanı",
+                    "9. Ordu Müfettişi",
+                    "Yıldırım Orduları Komutanı",
+                    "Harbiye Nazırı"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Mustafa Kemal Paşa'nın 9. Ordu Müfettişi olarak Samsun'a gönderilmesinin resmi gerekçesi neydi?",
+                "options": [
+                    "Bölgedeki asayişi sağlamak ve Türkleri silahsızlandırmak",
+                    "Milli Mücadele'yi başlatmak",
+                    "Rum çetelerini yok etmek",
+                    "Kongre toplamak"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Milli Mücadele'nin ilk genelgesi olan Havza Genelgesi'nde halktan ne yapması istenmiştir?",
+                "options": [
+                    "İşgalleri protesto eden mitingler düzenlenmesi",
+                    "Silah bırakılması",
+                    "İstanbul Hükümeti'ne itaat edilmesi",
+                    "Vergi verilmesi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Amasya Genelgesi'ni Mustafa Kemal dışında imzalayan veya onaylayan komutanlar kimlerdir?",
+                "options": [
+                    "Rauf Bey, Refet Bey, Ali Fuat Paşa, Kazım Karabekir (telgrafla), Cemal Paşa (telgrafla)",
+                    "İsmet İnönü, Fevzi Çakmak",
+                    "Kazım Özalp, Ali İhsan Sabis",
+                    "Enver Paşa, Talat Paşa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "'Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır' maddesiyle ne vurgulanmıştır?",
+                "options": [
+                    "Milli Egemenlik ve yöntem",
+                    "Milletin çaresizliği",
+                    "Padişahın yetkisi",
+                    "Dış yardımın önemi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Erzurum Kongresi, toplanış amacı ve katılım bakımından nasıl bir kongredir?",
+                "options": [
+                    "Bölgesel",
+                    "Ulusal",
+                    "Uluslararası",
+                    "Yerel"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Sivas Kongresi'nin en önemli özelliklerinden biri nedir?",
+                "options": [
+                    "Her yönüyle (toplanış, amaç, kararlar) ulusal olması",
+                    "Sadece Doğu illerini kapsaması",
+                    "Yabancı devlet temsilcilerinin katılması",
+                    "Padişahın onayıyla toplanması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Temsil Heyeti'nin görevi ne zaman sona ermiştir?",
+                "options": [
+                    "TBMM'nin açılmasıyla",
+                    "Sivas Kongresi'yle",
+                    "Lozan Antlaşması'yla",
+                    "Cumhuriyetin ilanıyla"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Erzurum Kongresi'nde reddedilen, Sivas Kongresi'nde kesin olarak reddedilen fikir nedir?",
+                "options": [
+                    "Manda ve himaye",
+                    "Saltanat",
+                    "Cumhuriyet",
+                    "İstiklal"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Anadolu halkının Milli Mücadele'den haberdar olmasını sağlamak için Sivas Kongresi'nde çıkarılmasına karar verilen gazete hangisidir?",
+                "options": [
+                    "İrade-i Milliye",
+                    "Hakimiyet-i Milliye",
+                    "Ceride-i Resmiye",
+                    "Takvim-i Vekayi"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Mustafa Kemal Paşa askerlik görevinden ne zaman ve nerede istifa etmiştir?",
+                "options": [
+                    "Erzurum Kongresi öncesinde (8-9 Temmuz gecesi)",
+                    "Samsun'a çıkmadan önce",
+                    "Amasya Genelgesi'nden sonra",
+                    "Sivas Kongresi sırasında"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "'Hattı müdafaa yoktur, sathı müdafaa vardır' sözü hangi savaşta söylenmemiştir (Bu dönemle ilgilidir)?",
+                "options": [
+                    "Sakarya Meydan Muharebesi",
+                    "Çanakkale Savaşı",
+                    "Trablusgarp Savaşı",
+                    "Balkan Savaşı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Damat Ferit Paşa Hükümeti'nin düşürülmesi Temsil Heyeti'nin hangi başarısıdır?",
+                "options": [
+                    "İlk büyük siyasi başarısı",
+                    "Askeri başarısı",
+                    "Ekonomik başarısı",
+                    "Kültürel başarısı"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Ali Fuat Paşa'nın Batı Cephesi Komutanlığı'na atanması Temsil Heyeti'nin hangi yetkiyi kullandığını gösterir?",
+                "options": [
+                    "Yürütme",
+                    "Yasama",
+                    "Yargı",
+                    "Arama"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Erzurum Kongresi'nin kararlarından biri olan 'Kuvay-ı Milliye'yi etkin, İrade-i Milliye'yi hakim kılmak esastır' sözü neyi ifade eder?",
+                "options": [
+                    "Milli iradenin ve halk gücünün önemini",
+                    "Ordunun gücünü",
+                    "Padişah iradesini",
+                    "Dış güçlere güveni"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Milli Mücadele'nin yol haritası hangi belgede çizilmiştir?",
+                "options": [
+                    "Amasya Genelgesi",
+                    "Havza Genelgesi",
+                    "Samsun Raporu",
+                    "Mondros Ateşkesi"
+                ],
+                "answer": 0
+            }
+        ]
+    },
+    {
+        "week": 14,
+        "title": "TBMM'nin Açılması ve Misak-ı Milli",
+        "summary": "<ul><li><strong>Amasya Görüşmeleri (20-22 Ekim 1919):</strong><br>- İstanbul Hükümeti (Salih Paşa) ile Temsil Heyeti (M. Kemal) arasında yapıldı.<br>- İstanbul Hükümeti, Temsil Heyeti'ni ve Milli Mücadele'yi resmen tanıdı.<br>- Mebusan Meclisi'nin toplanması kararlaştırıldı.</li><li><strong>Misak-ı Milli (28 Ocak 1920):</strong><br>- Son Osmanlı Mebusan Meclisi'nde kabul edildi.<br>- Milli sınırlar çizildi (Mondros imzalandığı andaki sınırlar).<br>- Tam bağımsızlık hedeflendi (Kapitülasyonlar reddedildi).<br>- Boğazlar, Azınlıklar, Borçlar ve Arapların durumu ile ilgili kararlar alındı.</li><li><strong>İstanbul'un İşgali (16 Mart 1920):</strong> Misak-ı Milli'nin kabulü üzerine İtilaf devletleri İstanbul'u resmen işgal etti ve Meclis-i Mebusan'ı dağıttı. Bu durum, Ankara'da yeni bir meclisin açılmasına zemin hazırladı.</li><li><strong>TBMM'nin Açılması (23 Nisan 1920):</strong><br>- 'Olağanüstü yetkilere sahip' olarak açıldı.<br>- Kurucu meclis özelliğindedir.<br>- Meclis Hükümeti Sistemi benimsendi (Meclis başkanı hükümetin de başkanıdır).<br>- Egemenlik kayıtsız şartsız millete verildi.</li></ul>",
+        "questions": [
+            {
+                "question": "İstanbul Hükümeti'nin Temsil Heyeti'ni ve Milli Mücadele'yi resmen tanıdığı olay hangisidir?",
+                "options": [
+                    "Bilecik Görüşmeleri",
+                    "Amasya Genelgesi",
+                    "Amasya Görüşmeleri",
+                    "Sivas Kongresi"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "TBMM'nin açılmasına doğrudan zemin hazırlayan olay nedir?",
+                "options": [
+                    "Sivas Kongresi",
+                    "Misak-ı Milli'nin kabulü ve İstanbul'un işgali",
+                    "İzmir'in işgali",
+                    "Amasya Genelgesi"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "Son Osmanlı Mebusan Meclisi'nde kabul edilen ve Türk vatanının sınırlarını çizen belge hangisidir?",
+                "options": [
+                    "Senedi İttifak",
+                    "Tanzimat Fermanı",
+                    "Misak-ı Milli",
+                    "Teşkilat-ı Esasiye"
+                ],
+                "answer": 2
+            },
+            {
+                "question": "Misak-ı Milli kararları ile aşağıdakilerden hangisi reddedilmiştir?",
+                "options": [
+                    "Ulusal Egemenlik",
+                    "Kapitülasyonlar",
+                    "Düzenli Ordu",
+                    "Saltanat"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "I. TBMM'nin özellikleri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kurucu meclistir",
+                    "Güçler birliği ilkesi vardır",
+                    "Olağanüstü yetkilere sahiptir",
+                    "Kabine sistemini benimsemiştir"
+                ],
+                "answer": 3
+            },
+            {
+                "question": "Amasya Görüşmeleri'nde İstanbul Hükümeti'ni kim temsil etmiştir?",
+                "options": [
+                    "Salih Paşa",
+                    "Damat Ferit Paşa",
+                    "Ali Rıza Paşa",
+                    "Tevfik Paşa"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Misak-ı Milli'de hangi bölgeler için halk oylaması (plebisit) istenmiştir?",
+                "options": [
+                    "Kars, Ardahan, Batum (Elviye-i Selase), Batı Trakya ve Arap toprakları",
+                    "İzmir ve çevresi",
+                    "İstanbul ve Boğazlar",
+                    "Doğu Anadolu"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İstanbul'un 16 Mart 1920'de İtilaf Devletleri tarafından resmen işgal edilmesinin temel sebebi nedir?",
+                "options": [
+                    "Misak-ı Milli'nin kabul edilmesi",
+                    "Mustafa Kemal'in Ankara'ya gelmesi",
+                    "Yunanlıların İzmir'i işgali",
+                    "Anadolu'da isyanların çıkması"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İtalyanlar Milli Mücadele döneminde Anadolu'dan ne zaman çekilmeye başlamışlardır?",
+                "options": [
+                    "II. İnönü Savaşı'ndan sonra",
+                    "Sakarya Savaşı'ndan sonra",
+                    "Büyük Taarruz'dan sonra",
+                    "Lozan'da"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "TBMM'nin açılmasıyla 'Egemenlik kayıtsız şartsız milletindir' ilkesi hayata geçmiştir. Bu durum neyin habercisidir?",
+                "options": [
+                    "Yeni bir devletin kurulduğunun",
+                    "Saltanatın güçlendiğinin",
+                    "Mandanın kabul edildiğinin",
+                    "Savaşın bittiğinin"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İlk TBMM'de 'Güçler Birliği' (Yasama, Yürütme, Yargı'nın mecliste toplanması) ilkesinin benimsenme nedeni nedir?",
+                "options": [
+                    "Kararları hızlı almak ve uygulamak",
+                    "Demokrasiyi tam uygulamak",
+                    "Padişahı yok saymak",
+                    "Bakanlıkları azaltmak"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "TBMM'ye karşı çıkarılan isyanları bastırmak için çıkarılan kanun hangisidir?",
+                "options": [
+                    "Hıyanet-i Vataniye Kanunu",
+                    "Teşkilat-ı Esasiye",
+                    "Takrir-i Sükun",
+                    "Tekalif-i Milliye"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İstiklal Mahkemeleri'nin üyeleri kimlerden oluşmuştur?",
+                "options": [
+                    "TBMM milletvekillerinden",
+                    "Askerlerden",
+                    "Hukukçulardan",
+                    "Yabancı gözlemcilerden"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Misak-ı Milli'de kapitülasyonlarla ilgili alınan karar nedir?",
+                "options": [
+                    "Kesinlikle kabul edilemez, kaldırılmalıdır",
+                    "Devam etmelidir",
+                    "Sadece ekonomik olanlar kalmalıdır",
+                    "İngiltere'ye verilmelidir"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Son Osmanlı Mebusan Meclisi'ne Erzurum milletvekili olarak seçilen ancak İstanbul'a gitmeyen lider kimdir?",
+                "options": [
+                    "Mustafa Kemal Paşa",
+                    "Kazım Karabekir",
+                    "Rauf Orbay",
+                    "İsmet İnönü"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İstanbul'un işgalini Ankara'ya haber veren kahraman telgrafçı kimdir?",
+                "options": [
+                    "Manastırlı Hamdi Bey",
+                    "Hasan Tahsin",
+                    "Sütçü İmam",
+                    "Şahin Bey"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "TBMM'nin açılış tarihi nedir?",
+                "options": [
+                    "23 Nisan 1920",
+                    "19 Mayıs 1919",
+                    "29 Ekim 1923",
+                    "30 Ağustos 1922"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İlk TBMM hükümet sistemine ne ad verilir?",
+                "options": [
+                    "Meclis Hükümeti Sistemi",
+                    "Kabine Sistemi",
+                    "Başkanlık Sistemi",
+                    "Parlamenter Sistem"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "Meclis Hükümeti Sisteminde Hükümet Başkanı kimdir?",
+                "options": [
+                    "Meclis Başkanı",
+                    "Cumhurbaşkanı",
+                    "Başbakan",
+                    "Padişah"
+                ],
+                "answer": 0
+            },
+            {
+                "question": "İstanbul Hükümeti'nin Milli Mücadele'yi engellemek için kurduğu orduya ne ad verilir?",
+                "options": [
+                    "Kuvay-ı İnzibatiye (Hilafet Ordusu)",
+                    "Hareket Ordusu",
+                    "Yıldırım Orduları",
+                    "Kuvay-ı Milliye"
+                ],
+                "answer": 0
+            }
+        ]
+    }
+]
